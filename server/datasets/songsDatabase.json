@@ -1,0 +1,2821 @@
+[
+  {
+    "id": "senorita-shawn-camila",
+    "title": "Señorita",
+    "artist": "Shawn Mendes & Camila Cabello",
+    "album": "Shawn Mendes (Deluxe) / Romance",
+    "year": 2019,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Pop", "Latin Pop"],
+    "moods": ["romantic", "groove", "warm", "energetic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "i love it when you call me senorita",
+      "i wish i could pretend i didn't need ya",
+      "but every touch is ooh la la la",
+      "i love the way you call me senorita oh wish i could pretend i did not need ya"
+    ],
+    "similarTags": ["latin-pop", "duet-pop", "romantic-english"]
+  },
+  {
+    "id": "dhinka-chika",
+    "title": "Dhinka Chika",
+    "artist": "Mika Singh & Amrita Kak",
+    "album": "Ready",
+    "year": 2011,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Dance Pop"],
+    "moods": ["energetic", "upbeat", "party", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "baara mahine mein baara tareeke se tujhko pyaar jataunga",
+      "dhinka chika dhinka chika re",
+      "बारह महीने में बारह तरीके से तुझको प्यार जताऊंगा"
+    ],
+    "similarTags": ["upbeat-bollywood", "dance", "devi-sri-prasad"]
+  },
+  {
+    "id": "tum-hi-ho",
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Romantic Ballad"],
+    "moods": ["romantic", "sad", "emotional", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "hum tere bin ab reh nahi sakte tere bina kya wajood mera",
+      "kyunki tum hi ho ab tum hi ho zindagi ab tum hi ho",
+      "हम तेरे बिन अब रह नहीं सकते",
+      "क्योंकि तुम ही हो अब तुम ही हो"
+    ],
+    "similarTags": ["romantic-arijit", "mithoon", "ballad"]
+  },
+  {
+    "id": "channa-mereya",
+    "title": "Channa Mereya",
+    "artist": "Arijit Singh",
+    "album": "Ae Dil Hai Mushkil",
+    "year": 2016,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Acoustic Ballad"],
+    "moods": ["sad", "heartbreak", "emotional", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "achha chalta hoon duaon mein yaad rakhna",
+      "channa mereya mereya channa mereya",
+      "अच्छा चलता हूँ दुआओं में याद रखना",
+      "चन्ना मेरेया मेरेया"
+    ],
+    "similarTags": ["sad-arijit", "pritam", "heartbreak"]
+  },
+  {
+    "id": "kesariya",
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "album": "Brahmastra",
+    "year": 2022,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Bollywood", "Romantic Pop"],
+    "moods": ["romantic", "happy", "warm", "uplifting"],
+    "underrated": false,
+    "lyricSnippets": [
+      "kesariya tera ishq hai piya rang jaaun jo haath lagaaun",
+      "mujhko itna bataye koi kaise tujhse dil na lagaye koi",
+      "केसरिया तेरा इश्क़ है पिया"
+    ],
+    "similarTags": ["romantic-arijit", "pritam", "modern-bollywood-love"]
+  },
+  {
+    "id": "chaleya",
+    "title": "Chaleya",
+    "artist": "Arijit Singh & Shilpa Rao",
+    "album": "Jawan",
+    "year": 2023,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Bollywood", "Romantic Pop"],
+    "moods": ["romantic", "happy", "groove", "upbeat"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ishq mein dil bana hai ishq mein dil fanaa hai",
+      "chaleya teri oor tera chaleya",
+      "चलेया तेरी ओर तेरा चलेया"
+    ],
+    "similarTags": ["romantic-arijit", "modern-bollywood-love", "anirudh"]
+  },
+  {
+    "id": "satranga",
+    "title": "Satranga",
+    "artist": "Arijit Singh",
+    "album": "Animal",
+    "year": 2023,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Bollywood", "Romantic Ballad"],
+    "moods": ["romantic", "emotional", "sad"],
+    "underrated": false,
+    "lyricSnippets": [
+      "aadha tera ishq aadha mera aise ho poora chandramaa",
+      "satranga ishq re satranga"
+    ],
+    "similarTags": ["romantic-arijit", "emotional-duet"]
+  },
+  {
+    "id": "pehle-bhi-main",
+    "title": "Pehle Bhi Main",
+    "artist": "Vishal Mishra",
+    "album": "Animal",
+    "year": 2023,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "emotional", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "pehle bhi main tumse mila hoon pehli dafa hi milke laga",
+      "tune chhua zakhmon ko mere marham marham dil pe laga"
+    ],
+    "similarTags": ["modern-bollywood-love", "emotional-ballad"]
+  },
+  {
+    "id": "tere-vaaste",
+    "title": "Tere Vaaste",
+    "artist": "Varun Jain, Sachin-Jigar & Shadab Faridi",
+    "album": "Zara Hatke Zara Bachke",
+    "year": 2023,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "happy", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tere vaaste falak se main chaand launga",
+      "solah satrah sitaare sang baandh launga"
+    ],
+    "similarTags": ["modern-bollywood-love", "sachin-jigar"]
+  },
+  {
+    "id": "heeriye",
+    "title": "Heeriye",
+    "artist": "Jasleen Royal & Arijit Singh",
+    "album": "Heeriye (Single)",
+    "year": 2023,
+    "language": "Hinglish",
+    "decade": "2020s",
+    "genres": ["Indian Pop", "Romantic"],
+    "moods": ["romantic", "happy", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "heeriye heeriye aa teri hoke maraan",
+      "jind jaan karaan heeriye"
+    ],
+    "similarTags": ["romantic-arijit", "modern-bollywood-love"]
+  },
+  {
+    "id": "husn-anuv",
+    "title": "Husn",
+    "artist": "Anuv Jain",
+    "album": "Husn (Single)",
+    "year": 2023,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Indian Indie", "Acoustic"],
+    "moods": ["sad", "chill", "rainy", "study"],
+    "underrated": true,
+    "lyricSnippets": [
+      "dekho dekho kaisi baatein yahan ki hain saath par hain saath na bhi",
+      "haan main dekhoon tera husn"
+    ],
+    "similarTags": ["indie-hindi", "acoustic"]
+  },
+  {
+    "id": "agar-tum-saath-ho",
+    "title": "Agar Tum Saath Ho",
+    "artist": "Alka Yagnik & Arijit Singh",
+    "album": "Tamasha",
+    "year": 2015,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Soulful"],
+    "moods": ["sad", "emotional", "rainy", "melancholic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "pal bhar thahar jaao dil ye sambhal jaaye",
+      "tum saath ho ya na ho kya fark hai",
+      "अगर तुम साथ हो",
+      "पल भर ठहर जाओ दिल ये संभल जाए"
+    ],
+    "similarTags": ["rahman-ballad", "emotional-duet", "rainy"]
+  },
+  {
+    "id": "apna-bana-le",
+    "title": "Apna Bana Le",
+    "artist": "Arijit Singh & Sachin-Jigar",
+    "album": "Bhediya",
+    "year": 2022,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "chill", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tu mera koi na hoke bhi kuch laage",
+      "apna bana le piya apna bana le",
+      "तू मेरा कोई ना होके भी कुछ लागे"
+    ],
+    "similarTags": ["romantic-arijit", "modern-bollywood-love"]
+  },
+  {
+    "id": "raabta",
+    "title": "Raabta",
+    "artist": "Arijit Singh",
+    "album": "Agent Vinod",
+    "year": 2012,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "dreamy", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "kehte hain khuda ne is jahan mein sabhi ke liye",
+      "kuch to hai tujhse raabta",
+      "कुछ तो है तुझसे राब्ता"
+    ],
+    "similarTags": ["romantic-arijit", "pritam"]
+  },
+  {
+    "id": "shayad",
+    "title": "Shayad",
+    "artist": "Arijit Singh",
+    "album": "Love Aaj Kal",
+    "year": 2020,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "nostalgic", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "shayad kabhi na keh sakoon main tumko",
+      "kahe bina samajh lo tum shayad",
+      "शायद कभी ना कह सकूँ मैं तुमको"
+    ],
+    "similarTags": ["romantic-arijit", "modern-bollywood-love"]
+  },
+  {
+    "id": "hawayein",
+    "title": "Hawayein",
+    "artist": "Arijit Singh & Pritam",
+    "album": "Jab Harry Met Sejal",
+    "year": 2017,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "chill", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tujhko main rakh loon wahan jahan pe kahin hai mera yaqeen",
+      "le jaaye jaane kahan hawayein hawayein"
+    ],
+    "similarTags": ["romantic-arijit", "pritam"]
+  },
+  {
+    "id": "kabira",
+    "title": "Kabira",
+    "artist": "Tochi Raina & Rekha Bhardwaj",
+    "album": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Sufi Folk"],
+    "moods": ["sad", "emotional", "chill", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "re kabira maan jaa re fakeera maan jaa",
+      "kaisi teri khudgarzi na dhoop chune na chhaaon"
+    ],
+    "similarTags": ["pritam", "sufi-folk"]
+  },
+  {
+    "id": "ghungroo",
+    "title": "Ghungroo",
+    "artist": "Arijit Singh & Shilpa Rao",
+    "album": "War",
+    "year": 2019,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Disco Pop"],
+    "moods": ["energetic", "happy", "party", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ghungroo toot gaye main naachaan",
+      "par naino ki baat naina jaane hai"
+    ],
+    "similarTags": ["vishal-shekhar", "upbeat-bollywood"]
+  },
+  {
+    "id": "teri-ore",
+    "title": "Teri Ore",
+    "artist": "Rahat Fateh Ali Khan & Shreya Ghoshal",
+    "album": "Singh Is Kinng",
+    "year": 2008,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "melodic", "soothing"],
+    "underrated": false,
+    "lyricSnippets": [
+      "dil kho gaya ho gaya kisi ka ab raasta mil gaya khushi ka",
+      "teri ore teri ore haye rabba",
+      "तेरी ओर तेरी ओर"
+    ],
+    "similarTags": ["shreya-romantic", "pritam", "melodic-duet"]
+  },
+  {
+    "id": "sun-raha-hai-female",
+    "title": "Sunn Raha Hai (Female)",
+    "artist": "Shreya Ghoshal",
+    "album": "Aashiqui 2",
+    "year": 2013,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Rock Ballad"],
+    "moods": ["sad", "emotional", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "apne karam ki kar adaayein yaara yaara yaara",
+      "sunn raha hai na tu ro rahi hoon main",
+      "सुन रहा है ना तू रो रही हूँ मैं"
+    ],
+    "similarTags": ["shreya-emotional", "ankit-tiwari"]
+  },
+  {
+    "id": "bahara",
+    "title": "Bahara",
+    "artist": "Shreya Ghoshal & Sona Mohapatra",
+    "album": "I Hate Luv Storys",
+    "year": 2010,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Folk Pop"],
+    "moods": ["romantic", "happy", "uplifting"],
+    "underrated": false,
+    "lyricSnippets": [
+      "bahara bahara hua dil pehli baar ve",
+      "बहरा बहरा हुआ दिल पहली बार वे"
+    ],
+    "similarTags": ["shreya-romantic", "vishal-shekhar"]
+  },
+  {
+    "id": "pal-pal-har-pal",
+    "title": "Pal Pal Har Pal",
+    "artist": "Sonu Nigam & Shreya Ghoshal",
+    "album": "Lage Raho Munna Bhai",
+    "year": 2006,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "warm", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "pal pal har pal kaise katega pal har pal",
+      "पल पल हर पल कैसे कटेगा"
+    ],
+    "similarTags": ["shreya-romantic", "sonu-nigam"]
+  },
+  {
+    "id": "saathiya-shreya",
+    "title": "Saans",
+    "artist": "Mohit Chauhan & Shreya Ghoshal",
+    "album": "Jab Tak Hai Jaan",
+    "year": 2012,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "chill", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "saans mein teri saans mili to mujhe saans aayi",
+      "साँस में तेरी साँस मिली तो"
+    ],
+    "similarTags": ["shreya-romantic", "rahman-ballad"]
+  },
+  {
+    "id": "agar-tum-mil-jao",
+    "title": "Agar Tum Mil Jao",
+    "artist": "Shreya Ghoshal",
+    "album": "Zeher",
+    "year": 2005,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "emotional", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "agar tum mil jao zamana chhod denge hum",
+      "अगर तुम मिल जाओ ज़माना छोड़ देंगे हम"
+    ],
+    "similarTags": ["shreya-romantic"]
+  },
+  {
+    "id": "mere-dholna",
+    "title": "Mere Dholna",
+    "artist": "Shreya Ghoshal & M.G. Sreekumar",
+    "album": "Bhool Bhulaiyaa",
+    "year": 2007,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Classical Fusion"],
+    "moods": ["dramatic", "classical", "energetic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ami je tomar shudhu je tomar",
+      "mere dholna sun mere pyaar ki dhun"
+    ],
+    "similarTags": ["shreya-classical", "pritam"]
+  },
+  {
+    "id": "lag-jaa-gale",
+    "title": "Lag Jaa Gale",
+    "artist": "Lata Mangeshkar",
+    "album": "Woh Kaun Thi?",
+    "year": 1964,
+    "language": "Hindi",
+    "decade": "1960s",
+    "genres": ["Old Hindi", "Classic Bollywood"],
+    "moods": ["romantic", "nostalgic", "melancholic", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "lag jaa gale ki phir ye haseen raat ho na ho",
+      "shayad phir is janam mein mulakaat ho na ho",
+      "लग जा गले कि फिर ये हसीं रात हो ना हो"
+    ],
+    "similarTags": ["golden-era", "madan-mohan", "classic-melody"]
+  },
+  {
+    "id": "ajeeb-dastaan",
+    "title": "Ajeeb Dastaan Hai Yeh",
+    "artist": "Lata Mangeshkar",
+    "album": "Dil Apna Aur Preet Parai",
+    "year": 1960,
+    "language": "Hindi",
+    "decade": "1960s",
+    "genres": ["Old Hindi", "Classic Bollywood"],
+    "moods": ["nostalgic", "sad", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ajeeb dastaan hai yeh kahan shuru kahan khatam",
+      "yeh manzilein hai kaunsi na woh samajh sake na hum",
+      "अजीब दास्ताँ है ये कहाँ शुरू कहाँ ख़तम"
+    ],
+    "similarTags": ["golden-era", "shankar-jaikishan"]
+  },
+  {
+    "id": "pal-pal-dil-ke-paas",
+    "title": "Pal Pal Dil Ke Paas",
+    "artist": "Kishore Kumar",
+    "album": "Blackmail",
+    "year": 1973,
+    "language": "Hindi",
+    "decade": "1970s",
+    "genres": ["Old Hindi", "Classic Bollywood"],
+    "moods": ["romantic", "nostalgic", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "pal pal dil ke paas tum rehti ho",
+      "jeevan meethi pyaas ye kehti ho",
+      "पल पल दिल के पास तुम रहती हो"
+    ],
+    "similarTags": ["kishore-classic", "golden-era"]
+  },
+  {
+    "id": "yeh-shaam-mastani",
+    "title": "Yeh Shaam Mastani",
+    "artist": "Kishore Kumar",
+    "album": "Kati Patang",
+    "year": 1971,
+    "language": "Hindi",
+    "decade": "1970s",
+    "genres": ["Old Hindi", "Classic Bollywood"],
+    "moods": ["romantic", "chill", "happy", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "yeh shaam mastani madhosh kiye jaaye",
+      "mujhe dor koi kheenche teri ore liye jaaye",
+      "ये शाम मस्तानी मदहोश किए जाए"
+    ],
+    "similarTags": ["kishore-classic", "rd-burman"]
+  },
+  {
+    "id": "mere-sapno-ki-rani",
+    "title": "Mere Sapno Ki Rani",
+    "artist": "Kishore Kumar",
+    "album": "Aradhana",
+    "year": 1969,
+    "language": "Hindi",
+    "decade": "1960s",
+    "genres": ["Old Hindi", "Classic Bollywood"],
+    "moods": ["happy", "upbeat", "nostalgic", "romantic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "mere sapno ki rani kab aayegi tu",
+      "aayi rut mastaani kab aayegi tu",
+      "मेरे सपनों की रानी कब आएगी तू"
+    ],
+    "similarTags": ["kishore-classic", "sd-burman"]
+  },
+  {
+    "id": "gulabi-aankhen",
+    "title": "Gulabi Aankhen",
+    "artist": "Mohammed Rafi",
+    "album": "The Train",
+    "year": 1970,
+    "language": "Hindi",
+    "decade": "1970s",
+    "genres": ["Old Hindi", "Retro Pop"],
+    "moods": ["happy", "upbeat", "romantic", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "gulabi aankhen jo teri dekhi sharaabi ye dil ho gaya",
+      "sambhalo mujhko o mere yaaron sambhalna mushkil ho gaya"
+    ],
+    "similarTags": ["rd-burman", "rafi-classic"]
+  },
+  {
+    "id": "chura-liya-hai-tumne",
+    "title": "Chura Liya Hai Tumne Jo Dil Ko",
+    "artist": "Asha Bhosle & Mohammed Rafi",
+    "album": "Yaadon Ki Baaraat",
+    "year": 1973,
+    "language": "Hindi",
+    "decade": "1970s",
+    "genres": ["Old Hindi", "Classic Bollywood"],
+    "moods": ["romantic", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "chura liya hai tumne jo dil ko nazar nahi churana sanam",
+      "चुरा लिया है तुमने जो दिल को"
+    ],
+    "similarTags": ["rd-burman", "golden-era"]
+  },
+  {
+    "id": "tujhse-naraz-nahin",
+    "title": "Tujhse Naraz Nahin Zindagi",
+    "artist": "Anup Ghoshal / Lata Mangeshkar",
+    "album": "Masoom",
+    "year": 1983,
+    "language": "Hindi",
+    "decade": "1980s",
+    "genres": ["Old Hindi", "Classic Bollywood"],
+    "moods": ["sad", "reflective", "melancholic", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tujhse naraz nahin zindagi hairaan hoon main",
+      "tere masoom sawaalon se pareshaan hoon main",
+      "तुझसे नाराज़ नहीं ज़िन्दगी हैरान हूँ मैं"
+    ],
+    "similarTags": ["rd-burman", "gulzar", "classic-melody"]
+  },
+  {
+    "id": "tujhe-dekha-to",
+    "title": "Tujhe Dekha To",
+    "artist": "Kumar Sanu & Lata Mangeshkar",
+    "album": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "language": "Hindi",
+    "decade": "1990s",
+    "genres": ["Bollywood", "90s Romantic"],
+    "moods": ["romantic", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tujhe dekha to yeh jaana sanam pyaar hota hai deewana sanam",
+      "तुझे देखा तो ये जाना सनम"
+    ],
+    "similarTags": ["90s-bollywood", "jatin-lalit"]
+  },
+  {
+    "id": "pehla-nasha",
+    "title": "Pehla Nasha",
+    "artist": "Udit Narayan & Sadhana Sargam",
+    "album": "Jo Jeeta Wohi Sikandar",
+    "year": 1992,
+    "language": "Hindi",
+    "decade": "1990s",
+    "genres": ["Bollywood", "90s Romantic"],
+    "moods": ["romantic", "dreamy", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "pehla nasha pehla khumaar naya pyaar hai naya intezaar",
+      "पहला नशा पहला खुमार"
+    ],
+    "similarTags": ["90s-bollywood", "jatin-lalit"]
+  },
+  {
+    "id": "chaiyya-chaiyya",
+    "title": "Chaiyya Chaiyya",
+    "artist": "Sukhwinder Singh & Sapna Awasthi",
+    "album": "Dil Se..",
+    "year": 1998,
+    "language": "Hindi",
+    "decade": "1990s",
+    "genres": ["Bollywood", "Sufi Folk Fusion"],
+    "moods": ["energetic", "upbeat", "workout", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "chal chaiyya chaiyya chaiyya chaiyya",
+      "jinke sar ho ishq ki chhaaon paanv ke neeche jannat hogi",
+      "चल छैय्या छैय्या"
+    ],
+    "similarTags": ["rahman-energy", "sufi-fusion"]
+  },
+  {
+    "id": "kal-ho-naa-ho",
+    "title": "Kal Ho Naa Ho",
+    "artist": "Sonu Nigam",
+    "album": "Kal Ho Naa Ho",
+    "year": 2003,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Emotional Ballad"],
+    "moods": ["sad", "emotional", "reflective", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "har ghadi badal rahi hai roop zindagi",
+      "har pal yahan jee bhar jiyo jo hai sama kal ho naa ho",
+      "हर घड़ी बदल रही है रूप ज़िन्दगी"
+    ],
+    "similarTags": ["sonu-nigam", "shankar-ehsaan-loy"]
+  },
+  {
+    "id": "tum-se-hi",
+    "title": "Tum Se Hi",
+    "artist": "Mohit Chauhan",
+    "album": "Jab We Met",
+    "year": 2007,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Acoustic Romantic"],
+    "moods": ["romantic", "happy", "chill", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "na hai yeh paana na khona hi hai tera hona hi hai",
+      "tum se hi din hota hai surmayi shaam aati hai",
+      "तुम से ही दिन होता है"
+    ],
+    "similarTags": ["pritam", "acoustic-bollywood"]
+  },
+  {
+    "id": "zara-sa",
+    "title": "Zara Sa",
+    "artist": "KK & Pritam",
+    "album": "Jannat",
+    "year": 2008,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Romantic Rock"],
+    "moods": ["romantic", "emotional", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "zara si dil mein de jagah tu zara sa apna le bana",
+      "zara sa khwabon mein saja tu"
+    ],
+    "similarTags": ["kk-classics", "pritam"]
+  },
+  {
+    "id": "aankhon-mein-teri",
+    "title": "Aankhon Mein Teri (Ajab Si)",
+    "artist": "KK",
+    "album": "Om Shanti Om",
+    "year": 2007,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Romantic"],
+    "moods": ["romantic", "happy", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "aankhon mein teri ajab si ajab si adaayein hain",
+      "dil ko bana de jo patang saansein ye teri woh hawayein hain"
+    ],
+    "similarTags": ["kk-classics", "vishal-shekhar"]
+  },
+  {
+    "id": "pehli-nazar-mein",
+    "title": "Pehli Nazar Mein",
+    "artist": "Atif Aslam & Pritam",
+    "album": "Race",
+    "year": 2008,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Romantic Pop"],
+    "moods": ["romantic", "chill", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "pehli nazar mein kaisa jaadu kar diya",
+      "tera ban baitha hai mera jiya"
+    ],
+    "similarTags": ["atif-aslam", "pritam"]
+  },
+  {
+    "id": "tera-hone-laga-hoon",
+    "title": "Tera Hone Laga Hoon",
+    "artist": "Atif Aslam & Alisha Chinai",
+    "album": "Ajab Prem Ki Ghazab Kahani",
+    "year": 2009,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Romantic Pop"],
+    "moods": ["romantic", "happy", "upbeat"],
+    "underrated": false,
+    "lyricSnippets": [
+      "shining in the setting sun like a pearl upon the ocean",
+      "tera hone laga hoon khone laga hoon jab se mila hoon"
+    ],
+    "similarTags": ["atif-aslam", "pritam"]
+  },
+  {
+    "id": "kun-faya-kun",
+    "title": "Kun Faya Kun",
+    "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Sufi Qawwali"],
+    "moods": ["chill", "devotional", "sufi", "study", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "kun faya kun kun faya kun",
+      "jab kahin pe kuch nahi bhi nahi tha wahi tha wahi tha",
+      "कुन फाया कुन"
+    ],
+    "similarTags": ["rahman-sufi", "spiritual"]
+  },
+  {
+    "id": "nadaan-parinde",
+    "title": "Nadaan Parinde",
+    "artist": "A.R. Rahman & Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Sufi Rock"],
+    "moods": ["sad", "emotional", "reflective", "energetic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "o nadaan parinde ghar aaja",
+      "kaaga re kaaga re mori itni araj tose",
+      "ओ नादान परिंदे घर आजा"
+    ],
+    "similarTags": ["rahman-sufi", "rock-ballad"]
+  },
+  {
+    "id": "zinda-bm",
+    "title": "Zinda",
+    "artist": "Siddharth Mahadevan",
+    "album": "Bhaag Milkha Bhaag",
+    "year": 2013,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Rock Anthem"],
+    "moods": ["energetic", "workout", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "hawaon se jo maanga hissa mera to badle mein hawa ne saans di",
+      "zinda hai to pyaala poora bhar le"
+    ],
+    "similarTags": ["workout-hindi", "shankar-ehsaan-loy"]
+  },
+  {
+    "id": "kar-har-maidaan-fateh",
+    "title": "Kar Har Maidaan Fateh",
+    "artist": "Sukhwinder Singh & Shreya Ghoshal",
+    "album": "Sanju",
+    "year": 2018,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Anthem"],
+    "moods": ["energetic", "workout", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "kar har maidaan fateh re bandeya",
+      "har maidaan fateh"
+    ],
+    "similarTags": ["workout-hindi", "shreya-power"]
+  },
+  {
+    "id": "iktara",
+    "title": "Iktara",
+    "artist": "Kavita Seth & Amitabh Bhattacharya",
+    "album": "Wake Up Sid",
+    "year": 2009,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Bollywood", "Indie Folk"],
+    "moods": ["chill", "rainy", "study", "reflective"],
+    "underrated": true,
+    "lyricSnippets": [
+      "gunji si hai saari fiza jaise bajta ho shehnaiyan",
+      "sun rahi hoon sudh budh khoke koi main kahani",
+      "इकतारा"
+    ],
+    "similarTags": ["amit-trivedi", "acoustic-bollywood", "underrated-hindi"]
+  },
+  {
+    "id": "shaam-aisha",
+    "title": "Shaam",
+    "artist": "Amit Trivedi, Nikhil D'Souza & Neuman Pinto",
+    "album": "Aisha",
+    "year": 2010,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Acoustic Indie"],
+    "moods": ["chill", "study", "warm", "happy"],
+    "underrated": true,
+    "lyricSnippets": [
+      "shaam bhi koi jaise hai nadi leher leher jaise beh rahi hai",
+      "शाम भी कोई जैसे है नदी"
+    ],
+    "similarTags": ["amit-trivedi", "underrated-hindi", "acoustic"]
+  },
+  {
+    "id": "monta-re",
+    "title": "Monta Re",
+    "artist": "Swanand Kirkire & Amitabh Bhattacharya",
+    "album": "Lootera",
+    "year": 2013,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Folk Acoustic"],
+    "moods": ["chill", "nostalgic", "study", "warm"],
+    "underrated": true,
+    "lyricSnippets": [
+      "kagaz ke do pankh leke uda chala jaaye re",
+      "monta re",
+      "कागज़ के दो पंख लेके"
+    ],
+    "similarTags": ["amit-trivedi", "underrated-hindi"]
+  },
+  {
+    "id": "sawaar-loon",
+    "title": "Sawaar Loon",
+    "artist": "Monali Thakur",
+    "album": "Lootera",
+    "year": 2013,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Retro Acoustic"],
+    "moods": ["romantic", "chill", "nostalgic"],
+    "underrated": true,
+    "lyricSnippets": [
+      "hawa ke jhonke aaj mausamon se rooth gaye",
+      "sawaar loon sawaar loon"
+    ],
+    "similarTags": ["amit-trivedi", "underrated-hindi"]
+  },
+  {
+    "id": "phir-le-aya-dil",
+    "title": "Phir Le Aya Dil",
+    "artist": "Rekha Bhardwaj / Arijit Singh",
+    "album": "Barfi!",
+    "year": 2012,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Ghazal Fusion"],
+    "moods": ["sad", "rainy", "melancholic", "chill"],
+    "underrated": true,
+    "lyricSnippets": [
+      "phir le aya dil majboor kya kije",
+      "raas na aaya rehna door kya kije",
+      "फिर ले आया दिल मजबूर क्या कीजे"
+    ],
+    "similarTags": ["pritam", "underrated-hindi", "ghazal"]
+  },
+  {
+    "id": "alag-aasmaan",
+    "title": "Alag Aasmaan",
+    "artist": "Anuv Jain",
+    "album": "Alag Aasmaan (Single)",
+    "year": 2020,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Indian Indie", "Acoustic"],
+    "moods": ["chill", "sad", "romantic", "study", "rainy"],
+    "underrated": true,
+    "lyricSnippets": [
+      "nayi sadkon pe aate jaate rehte hain",
+      "hum dono hi alag aasmaan ke neeche"
+    ],
+    "similarTags": ["indie-hindi", "acoustic"]
+  },
+  {
+    "id": "choo-lo",
+    "title": "Choo Lo",
+    "artist": "The Local Train",
+    "album": "Aalas Ka Pedh",
+    "year": 2015,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Hindi Rock", "Indian Indie"],
+    "moods": ["sad", "emotional", "rainy"],
+    "underrated": true,
+    "lyricSnippets": [
+      "khada hoon aaj bhi wahin ke dil phir beqaraar hai",
+      "choo lo jo mujhe tum kabhi kho na jaaun main raat din"
+    ],
+    "similarTags": ["indie-hindi", "hindi-rock"]
+  },
+  {
+    "id": "cold-mess",
+    "title": "cold/mess",
+    "artist": "Prateek Kuhad",
+    "album": "cold/mess (EP)",
+    "year": 2018,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Indie Folk", "Acoustic"],
+    "moods": ["sad", "chill", "rainy", "study"],
+    "underrated": true,
+    "lyricSnippets": [
+      "when i feel cold i'll keep you close",
+      "i wish i could leave you my love but my heart is a mess"
+    ],
+    "similarTags": ["indie-acoustic", "rainy-english"]
+  },
+  {
+    "id": "pasoori",
+    "title": "Pasoori",
+    "artist": "Ali Sethi & Shae Gill",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi Pop", "Folk Fusion"],
+    "moods": ["chill", "groove", "romantic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "agg lavan majboori nu aan jaan di pasoori nu",
+      "zehr bane haan teri pee jaawan main poori nu"
+    ],
+    "similarTags": ["coke-studio", "folk-fusion"]
+  },
+  {
+    "id": "bohemian-rhapsody",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night at the Opera",
+    "year": 1975,
+    "language": "English",
+    "decade": "1970s",
+    "genres": ["Rock", "Progressive Rock"],
+    "moods": ["dramatic", "energetic", "classic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "is this the real life is this just fantasy",
+      "caught in a landslide no escape from reality",
+      "mama just killed a man put a gun against his head"
+    ],
+    "similarTags": ["classic-rock", "queen"]
+  },
+  {
+    "id": "shape-of-you",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "album": "÷ (Divide)",
+    "year": 2017,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Pop", "Dancehall Pop"],
+    "moods": ["energetic", "happy", "workout", "romantic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "the club isn't the best place to find a lover",
+      "i'm in love with the shape of you",
+      "push and pull like a magnet do"
+    ],
+    "similarTags": ["modern-pop", "ed-sheeran"]
+  },
+  {
+    "id": "perfect-ed",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "album": "÷ (Divide)",
+    "year": 2017,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Pop", "Acoustic Ballad"],
+    "moods": ["romantic", "warm", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "i found a love for me darling just dive right in",
+      "baby i'm dancing in the dark with you between my arms"
+    ],
+    "similarTags": ["romantic-english", "ed-sheeran"]
+  },
+  {
+    "id": "blinding-lights",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "album": "After Hours",
+    "year": 2019,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Synth-Pop", "Pop"],
+    "moods": ["energetic", "workout", "driving"],
+    "underrated": false,
+    "lyricSnippets": [
+      "i said ooh i'm blinded by the lights",
+      "no i can't sleep until i feel your touch"
+    ],
+    "similarTags": ["synth-pop", "workout-english"]
+  },
+  {
+    "id": "starboy-weeknd",
+    "title": "Starboy",
+    "artist": "The Weeknd feat. Daft Punk",
+    "album": "Starboy",
+    "year": 2016,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["R&B", "Synth-Pop"],
+    "moods": ["energetic", "workout", "groove"],
+    "underrated": false,
+    "lyricSnippets": [
+      "look what you've done i'm a motherfuckin' starboy",
+      "house so empty need a centerpiece"
+    ],
+    "similarTags": ["synth-pop", "weeknd"]
+  },
+  {
+    "id": "someone-like-you",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "album": "21",
+    "year": 2011,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Pop", "Soul Ballad"],
+    "moods": ["sad", "rainy", "emotional", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "never mind i'll find someone like you",
+      "i wish nothing but the best for you too"
+    ],
+    "similarTags": ["sad-english", "piano-ballad"]
+  },
+  {
+    "id": "rolling-in-the-deep",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "album": "21",
+    "year": 2010,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Soul", "Pop"],
+    "moods": ["energetic", "emotional", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "we could have had it all rolling in the deep",
+      "there's a fire starting in my heart reaching a fever pitch"
+    ],
+    "similarTags": ["adele", "soul-pop"]
+  },
+  {
+    "id": "fix-you",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "album": "X&Y",
+    "year": 2005,
+    "language": "English",
+    "decade": "2000s",
+    "genres": ["Alternative Rock", "Pop"],
+    "moods": ["sad", "emotional", "chill", "rainy", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "when you try your best but you don't succeed",
+      "lights will guide you home and ignite your bones"
+    ],
+    "similarTags": ["coldplay", "emotional-english"]
+  },
+  {
+    "id": "yellow-coldplay",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "year": 2000,
+    "language": "English",
+    "decade": "2000s",
+    "genres": ["Alternative Rock", "Indie"],
+    "moods": ["romantic", "chill", "study", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "look at the stars look how they shine for you",
+      "and it was all yellow"
+    ],
+    "similarTags": ["coldplay", "study-english"]
+  },
+  {
+    "id": "believer-imagine",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "album": "Evolve",
+    "year": 2017,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Pop Rock", "Rock"],
+    "moods": ["energetic", "workout", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "first things first i'mma say all the words inside my head",
+      "pain you made me a you made me a believer believer"
+    ],
+    "similarTags": ["workout-english", "energetic-rock"]
+  },
+  {
+    "id": "lose-yourself",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "album": "8 Mile (Soundtrack)",
+    "year": 2002,
+    "language": "English",
+    "decade": "2000s",
+    "genres": ["Hip-Hop", "Rap"],
+    "moods": ["energetic", "workout", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "you better lose yourself in the music the moment",
+      "you only get one shot do not miss your chance to blow"
+    ],
+    "similarTags": ["workout-english", "hip-hop"]
+  },
+  {
+    "id": "eye-of-the-tiger",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "album": "Eye of the Tiger",
+    "year": 1982,
+    "language": "English",
+    "decade": "1980s",
+    "genres": ["Rock", "Classic Rock"],
+    "moods": ["energetic", "workout", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "it's the eye of the tiger it's the thrill of the fight",
+      "rising up to the challenge of our rival"
+    ],
+    "similarTags": ["workout-english", "classic-rock"]
+  },
+  {
+    "id": "hotel-california",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "album": "Hotel California",
+    "year": 1976,
+    "language": "English",
+    "decade": "1970s",
+    "genres": ["Classic Rock", "Rock"],
+    "moods": ["chill", "nostalgic", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "welcome to the hotel california such a lovely place",
+      "on a dark desert highway cool wind in my hair"
+    ],
+    "similarTags": ["classic-rock", "guitar-solo"]
+  },
+  {
+    "id": "let-it-be",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "album": "Let It Be",
+    "year": 1970,
+    "language": "English",
+    "decade": "1970s",
+    "genres": ["Classic Rock", "Pop"],
+    "moods": ["chill", "study", "peaceful", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "when i find myself in times of trouble mother mary comes to me",
+      "speaking words of wisdom let it be"
+    ],
+    "similarTags": ["beatles", "study-english"]
+  },
+  {
+    "id": "love-story-ts",
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "album": "Fearless",
+    "year": 2008,
+    "language": "English",
+    "decade": "2000s",
+    "genres": ["Country Pop", "Pop"],
+    "moods": ["romantic", "happy", "uplifting"],
+    "underrated": false,
+    "lyricSnippets": [
+      "romeo take me somewhere we can be alone",
+      "marry me juliet you'll never have to be alone"
+    ],
+    "similarTags": ["taylor-swift", "romantic-english"]
+  },
+  {
+    "id": "cruel-summer-ts",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "album": "Lover",
+    "year": 2019,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Synth-Pop", "Pop"],
+    "moods": ["energetic", "happy", "romantic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "fever dream high in the quiet of the night you know that i caught it",
+      "it's cool that's what i tell em no rules in breakable heaven"
+    ],
+    "similarTags": ["taylor-swift", "modern-pop"]
+  },
+  {
+    "id": "flowers-miley",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "album": "Endless Summer Vacation",
+    "year": 2023,
+    "language": "English",
+    "decade": "2020s",
+    "genres": ["Pop", "Disco Pop"],
+    "moods": ["happy", "energetic", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "i can buy myself flowers write my name in the sand",
+      "talk to myself for hours say things you don't understand"
+    ],
+    "similarTags": ["modern-pop", "upbeat-pop"]
+  },
+  {
+    "id": "as-it-was",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "album": "Harry's House",
+    "year": 2022,
+    "language": "English",
+    "decade": "2020s",
+    "genres": ["Synth-Pop", "Pop"],
+    "moods": ["chill", "nostalgic", "upbeat"],
+    "underrated": false,
+    "lyricSnippets": [
+      "in this world it's just us you know it's not the same as it was",
+      "holdin' me back gravity's holdin' me back"
+    ],
+    "similarTags": ["modern-pop", "synth-pop"]
+  },
+  {
+    "id": "levitating-dua",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "album": "Future Nostalgia",
+    "year": 2020,
+    "language": "English",
+    "decade": "2020s",
+    "genres": ["Disco Pop", "Dance Pop"],
+    "moods": ["energetic", "happy", "workout", "party"],
+    "underrated": false,
+    "lyricSnippets": [
+      "if you wanna run away with me i know a galaxy",
+      "you want me i want you baby my sugarboo i'm levitating"
+    ],
+    "similarTags": ["modern-pop", "workout-english"]
+  },
+  {
+    "id": "heat-waves",
+    "title": "Heat Waves",
+    "artist": "Glass Animals",
+    "album": "Dreamland",
+    "year": 2020,
+    "language": "English",
+    "decade": "2020s",
+    "genres": ["Indie Pop", "Psychedelic Pop"],
+    "moods": ["chill", "nostalgic", "sad", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "sometimes all i think about is you late nights in the middle of june",
+      "heat waves been faking me out can't make you happier now"
+    ],
+    "similarTags": ["indie-pop", "chill-english"]
+  },
+  {
+    "id": "all-of-me",
+    "title": "All of Me",
+    "artist": "John Legend",
+    "album": "Love in the Future",
+    "year": 2013,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["R&B", "Soul Ballad"],
+    "moods": ["romantic", "chill", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "cause all of me loves all of you",
+      "love your curves and all your edges all your perfect imperfections"
+    ],
+    "similarTags": ["romantic-english", "piano-ballad"]
+  },
+  {
+    "id": "lovely-billie",
+    "title": "lovely",
+    "artist": "Billie Eilish & Khalid",
+    "album": "13 Reasons Why (Season 2 Soundtrack)",
+    "year": 2018,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Indie Pop", "Alternative"],
+    "moods": ["sad", "rainy", "chill", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "isn't it lovely all alone heart made of glass my mind of stone",
+      "tear me to pieces skin to bone hello welcome home"
+    ],
+    "similarTags": ["study-english", "sad-english"]
+  },
+  {
+    "id": "die-with-a-smile",
+    "title": "Die With A Smile",
+    "artist": "Lady Gaga & Bruno Mars",
+    "album": "Die With A Smile (Single)",
+    "year": 2024,
+    "language": "English",
+    "decade": "2020s",
+    "genres": ["Pop", "Soft Rock Ballad"],
+    "moods": ["romantic", "emotional", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "if the world was ending i'd wanna be next to you",
+      "if the party was over and our time on earth was through"
+    ],
+    "similarTags": ["duet-pop", "romantic-english"]
+  },
+  {
+    "id": "despacito",
+    "title": "Despacito",
+    "artist": "Luis Fonsi & Daddy Yankee",
+    "album": "Vida",
+    "year": 2017,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Latin Pop", "Reggaeton"],
+    "moods": ["energetic", "happy", "party"],
+    "underrated": false,
+    "lyricSnippets": [
+      "si sabes que ya llevo un rato mirandote",
+      "despacito quiero respirar tu cuello despacito"
+    ],
+    "similarTags": ["latin-pop"]
+  },
+  {
+    "id": "night-changes",
+    "title": "Night Changes",
+    "artist": "One Direction",
+    "album": "Four",
+    "year": 2014,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Pop", "Soft Pop"],
+    "moods": ["romantic", "nostalgic", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "we're only getting older baby and i've been thinking about it lately",
+      "even when the night changes it will never change me and you"
+    ],
+    "similarTags": ["romantic-english", "nostalgic-pop"]
+  },
+  {
+    "id": "let-her-go",
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "album": "All the Little Lights",
+    "year": 2012,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Indie Folk", "Acoustic"],
+    "moods": ["sad", "rainy", "chill", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "well you only need the light when it's burning low",
+      "only miss the sun when it starts to snow only know you love her when you let her go"
+    ],
+    "similarTags": ["sad-english", "acoustic"]
+  },
+  {
+    "id": "see-you-again",
+    "title": "See You Again",
+    "artist": "Wiz Khalifa feat. Charlie Puth",
+    "album": "Furious 7 (Soundtrack)",
+    "year": 2015,
+    "language": "English",
+    "decade": "2010s",
+    "genres": ["Pop Rap", "Ballad"],
+    "moods": ["emotional", "nostalgic", "sad"],
+    "underrated": false,
+    "lyricSnippets": [
+      "it's been a long day without you my friend",
+      "and i'll tell you all about it when i see you again"
+    ],
+    "similarTags": ["emotional-english"]
+  },
+  {
+    "id": "river-flows-in-you",
+    "title": "River Flows in You",
+    "artist": "Yiruma",
+    "album": "First Love",
+    "year": 2001,
+    "language": "English",
+    "decade": "2000s",
+    "genres": ["Instrumental Piano", "Classical Crossover"],
+    "moods": ["study", "chill", "peaceful", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [],
+    "similarTags": ["study-english", "instrumental-focus"]
+  },
+  {
+    "id": "claire-de-lune",
+    "title": "Clair de Lune",
+    "artist": "Claude Debussy",
+    "album": "Suite bergamasque",
+    "year": 1905,
+    "language": "English",
+    "decade": "1900s",
+    "genres": ["Classical", "Instrumental Piano"],
+    "moods": ["study", "chill", "peaceful", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [],
+    "similarTags": ["study-english", "instrumental-focus"]
+  },
+  {
+    "id": "so-what-miles",
+    "title": "So What",
+    "artist": "Miles Davis",
+    "album": "Kind of Blue",
+    "year": 1959,
+    "language": "English",
+    "decade": "1950s",
+    "genres": ["Jazz", "Modal Jazz"],
+    "moods": ["study", "chill", "focus"],
+    "underrated": false,
+    "lyricSnippets": [],
+    "similarTags": ["study-english", "jazz-focus"]
+  },
+  {
+    "id": "lover-diljit",
+    "title": "Lover",
+    "artist": "Diljit Dosanjh",
+    "album": "MoonChild Era",
+    "year": 2021,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi Pop", "Synth-Pop"],
+    "moods": ["romantic", "happy", "chill", "groove"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ni tu karle pyar sanu karle",
+      "ho gaya main tera lover lover"
+    ],
+    "similarTags": ["punjabi-romantic", "diljit-dosanjh"]
+  },
+  {
+    "id": "do-you-know-diljit",
+    "title": "Do You Know",
+    "artist": "Diljit Dosanjh",
+    "album": "Do You Know (Single)",
+    "year": 2016,
+    "language": "Punjabi",
+    "decade": "2010s",
+    "genres": ["Punjabi Pop", "Romantic"],
+    "moods": ["romantic", "chill", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "do you know main tainu kinna pyaar karda",
+      "do you know main tere utte kinna marda"
+    ],
+    "similarTags": ["punjabi-romantic", "diljit-dosanjh"]
+  },
+  {
+    "id": "goat-diljit",
+    "title": "G.O.A.T.",
+    "artist": "Diljit Dosanjh",
+    "album": "G.O.A.T.",
+    "year": 2020,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi", "Hip-Hop", "Bhangra"],
+    "moods": ["energetic", "workout", "party", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "jatt da muqabla dass mainu kithe hai ni",
+      "bhavein bollywood vich khanne aale yaar ni"
+    ],
+    "similarTags": ["punjabi-workout", "diljit-dosanjh", "punjabi-hiphop"]
+  },
+  {
+    "id": "born-to-shine-diljit",
+    "title": "Born to Shine",
+    "artist": "Diljit Dosanjh",
+    "album": "G.O.A.T.",
+    "year": 2020,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi", "Pop", "Bhangra"],
+    "moods": ["energetic", "party", "workout", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "kaali gaddi kaale sheeshe kaale ainak",
+      "jatt born to shine aa"
+    ],
+    "similarTags": ["punjabi-party", "diljit-dosanjh"]
+  },
+  {
+    "id": "softly-karan-aujla",
+    "title": "Softly",
+    "artist": "Karan Aujla & Ikky",
+    "album": "Making Memories",
+    "year": 2023,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi Pop", "R&B"],
+    "moods": ["romantic", "chill", "groove", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "boliyan tu gallan pyar waliyan",
+      "softly softly touch me softly"
+    ],
+    "similarTags": ["punjabi-pop", "karan-aujla"]
+  },
+  {
+    "id": "tauba-tauba-aujla",
+    "title": "Tauba Tauba",
+    "artist": "Karan Aujla",
+    "album": "Bad Newz",
+    "year": 2024,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi", "Bollywood", "Dance Pop"],
+    "moods": ["party", "energetic", "workout", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "husn tera tauba tauba tauba",
+      "karde tabaah tainu vekh ke"
+    ],
+    "similarTags": ["punjabi-party", "karan-aujla", "dance"]
+  },
+  {
+    "id": "excuses-ap-dhillon",
+    "title": "Excuses",
+    "artist": "AP Dhillon, Gurinder Gill & Intense",
+    "album": "Excuses (Single)",
+    "year": 2020,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi", "Hip-Hop", "Pop"],
+    "moods": ["sad", "chill", "heartbreak", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "mere dil naal laare ni tu laun waliye",
+      "kehndi hundi si chan tak raah bana de"
+    ],
+    "similarTags": ["punjabi-sad", "ap-dhillon", "punjabi-pop"]
+  },
+  {
+    "id": "brown-munde-ap",
+    "title": "Brown Munde",
+    "artist": "AP Dhillon, Gurinder Gill & Shinda Kahlon",
+    "album": "Brown Munde (Single)",
+    "year": 2020,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi", "Hip-Hop", "Trap"],
+    "moods": ["energetic", "workout", "party", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "brown munde brown munde",
+      "chaska ae yaariyan da nasha nahio karde"
+    ],
+    "similarTags": ["punjabi-hiphop", "workout", "ap-dhillon"]
+  },
+  {
+    "id": "295-sidhu",
+    "title": "295",
+    "artist": "Sidhu Moose Wala",
+    "album": "Moosetape",
+    "year": 2021,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi", "Hip-Hop", "Rap"],
+    "moods": ["motivational", "energetic", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "sach bolega tan milu 295",
+      "jatt da muqabla na mileya"
+    ],
+    "similarTags": ["punjabi-hiphop", "sidhu-moose-wala"]
+  },
+  {
+    "id": "cheques-shubh",
+    "title": "Cheques",
+    "artist": "Shubh",
+    "album": "Still Rollin",
+    "year": 2023,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi", "Hip-Hop"],
+    "moods": ["energetic", "workout", "party", "driving"],
+    "underrated": false,
+    "lyricSnippets": [
+      "paise puise baare billo soche duniya",
+      "jatt paida hoya bas chaun vaaste"
+    ],
+    "similarTags": ["punjabi-hiphop", "shubh"]
+  },
+  {
+    "id": "mann-bharryaa-bpraak",
+    "title": "Mann Bharryaa",
+    "artist": "B Praak",
+    "album": "Mann Bharryaa (Single)",
+    "year": 2017,
+    "language": "Punjabi",
+    "decade": "2010s",
+    "genres": ["Punjabi", "Soulful Ballad"],
+    "moods": ["sad", "heartbreak", "emotional", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ve main tainu kinna chaunni aan eh gal teri soch ton pare",
+      "methon tera mann bharryaa mann bharryaa badal gaya saara"
+    ],
+    "similarTags": ["punjabi-sad", "bpraak"]
+  },
+  {
+    "id": "bijlee-harrdy",
+    "title": "Bijlee Bijlee",
+    "artist": "Harrdy Sandhu",
+    "album": "Bijlee Bijlee (Single)",
+    "year": 2021,
+    "language": "Punjabi",
+    "decade": "2020s",
+    "genres": ["Punjabi Pop", "Dance Pop"],
+    "moods": ["party", "energetic", "happy", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "chann di kudi badlaan di behan saare tainu bijlee bijlee kehan",
+      "khabbi seat te baitha ke"
+    ],
+    "similarTags": ["punjabi-party", "harrdy-sandhu"]
+  },
+  {
+    "id": "lahore-guru",
+    "title": "Lahore",
+    "artist": "Guru Randhawa",
+    "album": "Lahore (Single)",
+    "year": 2017,
+    "language": "Punjabi",
+    "decade": "2010s",
+    "genres": ["Punjabi Pop", "Dance Pop"],
+    "moods": ["party", "romantic", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "lagdi lahore di aa jis hisaab naal hassdi aa",
+      "kudi da pata karo kehde pind di aa"
+    ],
+    "similarTags": ["punjabi-party", "guru-randhawa"]
+  },
+  {
+    "id": "sai-satinder-sartaaj",
+    "title": "Sai",
+    "artist": "Satinder Sartaaj",
+    "album": "Ibadat",
+    "year": 2010,
+    "language": "Punjabi",
+    "decade": "2010s",
+    "genres": ["Sufi", "Punjabi Folk"],
+    "moods": ["sufi", "chill", "peaceful", "study"],
+    "underrated": true,
+    "lyricSnippets": [
+      "sai ve saadi faryaad tere taayin",
+      "khali jholiyan nu bhar de sai"
+    ],
+    "similarTags": ["punjabi-sufi", "sufi-folk"]
+  },
+  {
+    "id": "dildarian-amrinder",
+    "title": "Dildarian",
+    "artist": "Amrinder Gill",
+    "album": "Dildarian",
+    "year": 2005,
+    "language": "Punjabi",
+    "decade": "2000s",
+    "genres": ["Punjabi", "Romantic", "Acoustic"],
+    "moods": ["romantic", "nostalgic", "chill"],
+    "underrated": true,
+    "lyricSnippets": [
+      "ik vaari haan karde mutiyare",
+      "ni main tere naal laiyan dildariyan"
+    ],
+    "similarTags": ["punjabi-romantic", "punjabi-classic"]
+  },
+  {
+    "id": "kun-faya-kun",
+    "title": "Kun Faya Kun",
+    "artist": "A.R. Rahman, Javed Ali & Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Sufi", "Qawwali", "Bollywood"],
+    "moods": ["sufi", "peaceful", "study", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "jab kahin pe kuch nahi bhi nahi tha wahi tha wahi tha",
+      "kun faya kun kun faya kun"
+    ],
+    "similarTags": ["sufi-bollywood", "ar-rahman"]
+  },
+  {
+    "id": "khwaja-mere-khwaja",
+    "title": "Khwaja Mere Khwaja",
+    "artist": "A.R. Rahman",
+    "album": "Jodhaa Akbar",
+    "year": 2008,
+    "language": "Hindi",
+    "decade": "2000s",
+    "genres": ["Sufi", "Qawwali", "Devotional"],
+    "moods": ["sufi", "peaceful", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "khwaja mere khwaja dil mein sama ja",
+      "bekason ki taqdeer tune hai sanwaari"
+    ],
+    "similarTags": ["sufi-bollywood", "ar-rahman"]
+  },
+  {
+    "id": "hoshwalon-ko-khabar",
+    "title": "Hoshwalon Ko Khabar Kya",
+    "artist": "Jagjit Singh",
+    "album": "Sarfarosh",
+    "year": 1999,
+    "language": "Hindi",
+    "decade": "1990s",
+    "genres": ["Ghazal", "Bollywood", "Classical"],
+    "moods": ["chill", "sad", "nostalgic", "rainy", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "hoshwalon ko khabar kya bekhudi kya cheez hai",
+      "ishq kijiye phir samajhiye zindagi kya cheez hai"
+    ],
+    "similarTags": ["ghazal", "jagjit-singh", "90s-classic"]
+  },
+  {
+    "id": "pehla-nasha",
+    "title": "Pehla Nasha",
+    "artist": "Udit Narayan & Sadhana Sargam",
+    "album": "Jo Jeeta Wohi Sikandar",
+    "year": 1992,
+    "language": "Hindi",
+    "decade": "1990s",
+    "genres": ["Bollywood", "90s Romantic"],
+    "moods": ["romantic", "nostalgic", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "pehla nasha pehla khumar naya pyaar hai naya intezar",
+      "chahe tum kuch na kaho maine sun liya"
+    ],
+    "similarTags": ["90s-bollywood", "romantic-classic"]
+  },
+  {
+    "id": "tujhe-dekha-to",
+    "title": "Tujhe Dekha To",
+    "artist": "Kumar Sanu & Lata Mangeshkar",
+    "album": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "language": "Hindi",
+    "decade": "1990s",
+    "genres": ["Bollywood", "90s Romantic"],
+    "moods": ["romantic", "nostalgic", "classic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tujhe dekha to yeh jaana sanam pyaar hota hai deewana sanam",
+      "ab yahan se kahan jaayein hum teri baahon mein mar jaayein hum"
+    ],
+    "similarTags": ["90s-bollywood", "romantic-classic"]
+  },
+  {
+    "id": "apna-time-aayega",
+    "title": "Apna Time Aayega",
+    "artist": "Ranveer Singh & DIVINE",
+    "album": "Gully Boy",
+    "year": 2019,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Hip-Hop", "Desi Rap", "Bollywood"],
+    "moods": ["workout", "energetic", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "apna time aayega tu nanga hi toh aaya hai kya ghanta lekar jayega",
+      "kisi ke haath nahi aayega apna time aayega"
+    ],
+    "similarTags": ["desi-hiphop", "workout-hindi"]
+  },
+  {
+    "id": "maan-meri-jaan",
+    "title": "Maan Meri Jaan",
+    "artist": "King",
+    "album": "Champagne Talk",
+    "year": 2022,
+    "language": "Hindi",
+    "decade": "2020s",
+    "genres": ["Indian Pop", "Hip-Hop", "Romantic"],
+    "moods": ["romantic", "chill", "groove"],
+    "underrated": false,
+    "lyricSnippets": [
+      "main teri aankhon mein udaasi kabhi dekh sakda nahi",
+      "tu maan meri jaan main tujhe jaane na dunga"
+    ],
+    "similarTags": ["indian-pop", "romantic-modern"]
+  },
+  {
+    "id": "o-sanam-lucky-ali",
+    "title": "O Sanam",
+    "artist": "Lucky Ali",
+    "album": "Sunoh",
+    "year": 1996,
+    "language": "Hindi",
+    "decade": "1990s",
+    "genres": ["Indian Indie", "Pop", "Acoustic"],
+    "moods": ["nostalgic", "chill", "rainy", "romantic"],
+    "underrated": true,
+    "lyricSnippets": [
+      "shaam savere teri yaadein aati hain",
+      "aake dil ko mere yun tadpati hain o sanam mohabbat ki kasam"
+    ],
+    "similarTags": ["indie-hindi", "90s-indie"]
+  },
+  {
+    "id": "sadda-haq",
+    "title": "Sadda Haq",
+    "artist": "Mohit Chauhan",
+    "album": "Rockstar",
+    "year": 2011,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Hindi Rock", "Bollywood"],
+    "moods": ["energetic", "workout", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "o eco-friendly nature ke rakshak main bhi hoon nature",
+      "sadda haq aithe rakh"
+    ],
+    "similarTags": ["hindi-rock", "ar-rahman", "workout-hindi"]
+  },
+  {
+    "id": "kar-har-maidaan-fateh",
+    "title": "Kar Har Maidaan Fateh",
+    "artist": "Sukhwinder Singh & Shreya Ghoshal",
+    "album": "Sanju",
+    "year": 2018,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Bollywood", "Rock", "Motivational"],
+    "moods": ["workout", "energetic", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "har maidaan fateh bande har maidaan fateh",
+      "ghayal parinda hai tu dikhla de zinda hai tu"
+    ],
+    "similarTags": ["workout-hindi", "motivational"]
+  },
+  {
+    "id": "52-gaj-ka-daman",
+    "title": "52 Gaj Ka Daman",
+    "artist": "Renuka Panwar",
+    "album": "52 Gaj Ka Daman (Single)",
+    "year": 2020,
+    "language": "Haryanvi",
+    "decade": "2020s",
+    "genres": ["Haryanvi", "Folk Pop", "Dance Pop"],
+    "moods": ["party", "energetic", "happy", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "52 gaj ka daman pehen matak chalungi",
+      "bawan gaj ka daman pehan matak chalungi",
+      "aapna roop rang sajake mehfil mein aaugi",
+      "बावन गज का दामन पहन मटक चालुंगी"
+    ],
+    "similarTags": ["haryanvi-dance", "folk-pop"]
+  },
+  {
+    "id": "teri-aakhya-ka-yo-kajal",
+    "title": "Teri Aakhya Ka Yo Kajal",
+    "artist": "DC Madana",
+    "album": "Teri Aakhya Ka Yo Kajal",
+    "year": 2016,
+    "language": "Haryanvi",
+    "decade": "2010s",
+    "genres": ["Haryanvi", "Dance Pop"],
+    "moods": ["party", "energetic", "workout", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "teri aakhya ka yo kajal manne kare se gori ghayal",
+      "tu sahaj sahaj paanv dharaye mera dhadke dil",
+      "तेरी आख्या का यो काजल मन्ने करे से गोरी घायल"
+    ],
+    "similarTags": ["haryanvi-dance"]
+  },
+  {
+    "id": "solid-body-haryanvi",
+    "title": "Solid Body",
+    "artist": "Raju Punjabi & Sheenam Katholic",
+    "album": "Solid Body",
+    "year": 2015,
+    "language": "Haryanvi",
+    "decade": "2010s",
+    "genres": ["Haryanvi", "Folk Pop", "Dance Pop"],
+    "moods": ["party", "energetic", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "solid body re teri solid body",
+      "manne kare se ishare teri solid body"
+    ],
+    "similarTags": ["haryanvi-dance"]
+  },
+  {
+    "id": "chatak-matak",
+    "title": "Chatak Matak",
+    "artist": "Renuka Panwar",
+    "album": "Chatak Matak",
+    "year": 2020,
+    "language": "Haryanvi",
+    "decade": "2020s",
+    "genres": ["Haryanvi", "Folk Pop"],
+    "moods": ["party", "happy", "energetic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "mere hath mein kade aur mathe pe bindi",
+      "chaal chalun chatak matak"
+    ],
+    "similarTags": ["haryanvi-dance"]
+  },
+  {
+    "id": "khalasi-gujarati",
+    "title": "Khalasi",
+    "artist": "Aditya Gadhvi & Achint",
+    "album": "Coke Studio Bharat Season 1",
+    "year": 2023,
+    "language": "Gujarati",
+    "decade": "2020s",
+    "genres": ["Gujarati", "Folk Fusion", "Indie"],
+    "moods": ["energetic", "happy", "groove", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "gotilo gotilo aavi gayo khalasi",
+      "mane pariwar ni maya nathi mane dariya ni maya chhe",
+      "ગોતીલો ગોતીલો આવી ગયો ખલાસી"
+    ],
+    "similarTags": ["gujarati-folk", "coke-studio"]
+  },
+  {
+    "id": "chogada-gujarati",
+    "title": "Chogada",
+    "artist": "Darshan Raval & Asees Kaur",
+    "album": "Loveyatri",
+    "year": 2018,
+    "language": "Gujarati",
+    "decade": "2010s",
+    "genres": ["Gujarati", "Bollywood", "Dance Pop", "Folk"],
+    "moods": ["party", "happy", "energetic", "romantic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "chogada tara chabila tara rangila tara rang bheru jue tari vaat re",
+      "haan chogada tara"
+    ],
+    "similarTags": ["gujarati-garba", "dance"]
+  },
+  {
+    "id": "nayan-ne-bandh-rakhine",
+    "title": "Nayan Ne Bandh Rakhine",
+    "artist": "Manhar Udhas",
+    "album": "Gujarati Ghazals",
+    "year": 1995,
+    "language": "Gujarati",
+    "decade": "1990s",
+    "genres": ["Gujarati", "Ghazal"],
+    "moods": ["romantic", "chill", "nostalgic", "study"],
+    "underrated": true,
+    "lyricSnippets": [
+      "nayan ne bandh rakhine mein jyare tamne joya chhe",
+      "તમે છો મારા દિલમાં નયન ને બંધ રાખીને"
+    ],
+    "similarTags": ["gujarati-ghazal", "ghazal"]
+  },
+  {
+    "id": "ekla-cholo-re",
+    "title": "Ekla Cholo Re",
+    "artist": "Rabindranath Tagore / Amitabh Bachchan",
+    "album": "Rabindra Sangeet / Kahaani",
+    "year": 1905,
+    "language": "Bengali",
+    "decade": "classic",
+    "genres": ["Bengali", "Rabindra Sangeet", "Folk"],
+    "moods": ["motivational", "peaceful", "classic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "jodi tor dak shune keu na ashe tobe ekla cholo re",
+      "যদি তোর ডাক শুনে কেউ না আসে তবে একলা চলো রে"
+    ],
+    "similarTags": ["bengali-classic", "rabindra-sangeet"]
+  },
+  {
+    "id": "tomake-chai-bengali",
+    "title": "Tomake Chai",
+    "artist": "Arijit Singh",
+    "album": "Gangster",
+    "year": 2016,
+    "language": "Bengali",
+    "decade": "2010s",
+    "genres": ["Bengali", "Romantic Pop"],
+    "moods": ["romantic", "chill", "emotional"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ami shudhu cheyechhi tomay tomake chai",
+      "তোমাকে চাই আমি শুধু চেয়েছি তোমায়"
+    ],
+    "similarTags": ["bengali-romantic", "arijit"]
+  },
+  {
+    "id": "why-this-kolaveri-di",
+    "title": "Why This Kolaveri Di",
+    "artist": "Dhanush & Anirudh Ravichander",
+    "album": "3",
+    "year": 2011,
+    "language": "Tamil",
+    "decade": "2010s",
+    "genres": ["Tamil", "Folk Pop", "Tanglish"],
+    "moods": ["happy", "party", "energetic", "sad"],
+    "underrated": false,
+    "lyricSnippets": [
+      "yo boys i am singing song soup song flop song",
+      "why this kolaveri kolaveri kolaveri di"
+    ],
+    "similarTags": ["tamil-pop", "anirudh"]
+  },
+  {
+    "id": "munbe-vaa-tamil",
+    "title": "Munbe Vaa",
+    "artist": "Shreya Ghoshal & Naresh Iyer (A.R. Rahman)",
+    "album": "Sillunu Oru Kaadhal",
+    "year": 2006,
+    "language": "Tamil",
+    "decade": "2000s",
+    "genres": ["Tamil", "Romantic", "Classical Crossover"],
+    "moods": ["romantic", "chill", "rainy", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "munbe vaa en anbe vaa oone vaa uyire vaa",
+      "முன்பே வா என் அன்பே வா"
+    ],
+    "similarTags": ["tamil-romantic", "ar-rahman"]
+  },
+  {
+    "id": "naatu-naatu-telugu",
+    "title": "Naatu Naatu",
+    "artist": "Rahul Sipligunj & Kaala Bhairava (M.M. Keeravani)",
+    "album": "RRR",
+    "year": 2022,
+    "language": "Telugu",
+    "decade": "2020s",
+    "genres": ["Telugu", "Folk", "Dance Pop"],
+    "moods": ["energetic", "party", "workout", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "naatu naatu naatu naatu naatu naatu veera naatu",
+      "నాటు నాటు నాటు వీర నాటు"
+    ],
+    "similarTags": ["telugu-dance", "workout"]
+  },
+  {
+    "id": "srivalli-telugu",
+    "title": "Srivalli",
+    "artist": "Sid Sriram (Devi Sri Prasad)",
+    "album": "Pushpa: The Rise",
+    "year": 2021,
+    "language": "Telugu",
+    "decade": "2020s",
+    "genres": ["Telugu", "Romantic", "Melody"],
+    "moods": ["romantic", "chill", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "chhoode chhoode chhoode chhoode srivalli",
+      "నీ చూపే బంగారమాయనే శ్రీవల్లి"
+    ],
+    "similarTags": ["telugu-romantic", "sid-sriram"]
+  },
+  {
+    "id": "jimikki-kammal-malayalam",
+    "title": "Entammede Jimikki Kammal",
+    "artist": "Vineeth Sreenivasan & Renjith Unni",
+    "album": "Velipadinte Pusthakam",
+    "year": 2017,
+    "language": "Malayalam",
+    "decade": "2010s",
+    "genres": ["Malayalam", "Folk", "Dance Pop"],
+    "moods": ["party", "happy", "energetic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "entammede jimikki kammal entappan kattond poye",
+      "എന്റമ്മേടെ ജിമിക്കി കമ്മൽ"
+    ],
+    "similarTags": ["malayalam-dance"]
+  },
+  {
+    "id": "malare-malayalam",
+    "title": "Malare",
+    "artist": "Vijay Yesudas",
+    "album": "Premam",
+    "year": 2015,
+    "language": "Malayalam",
+    "decade": "2010s",
+    "genres": ["Malayalam", "Acoustic", "Romantic"],
+    "moods": ["romantic", "chill", "rainy", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "malare ninne kaanathirunnal",
+      "മലരേ നിന്നെ കാണാതിരുന്നാൽ"
+    ],
+    "similarTags": ["malayalam-romantic"]
+  },
+  {
+    "id": "varaha-roopam-kannada",
+    "title": "Varaha Roopam",
+    "artist": "Sai Vignesh & B. Ajaneesh Loknath",
+    "album": "Kantara",
+    "year": 2022,
+    "language": "Kannada",
+    "decade": "2020s",
+    "genres": ["Kannada", "Devotional", "Folk", "Classical"],
+    "moods": ["devotional", "sufi", "motivational", "dramatic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "varaha roopam daiva varishtam",
+      "ವರಾಹ ರೂಪಂ ದೈವ ವರಿಷ್ಠಂ"
+    ],
+    "similarTags": ["kannada-devotional", "folk-classical"]
+  },
+  {
+    "id": "belageddu-kannada",
+    "title": "Belageddu",
+    "artist": "Vijay Prakash & B. Ajaneesh Loknath",
+    "album": "Kirik Party",
+    "year": 2016,
+    "language": "Kannada",
+    "decade": "2010s",
+    "genres": ["Kannada", "Acoustic", "Romantic"],
+    "moods": ["romantic", "happy", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "belageddu yaara mukhava nanu nodide",
+      "ಬೆಳಗೆದ್ದು ಯಾರ ಮುಖವ ನಾನು ನೋಡಿದೆ"
+    ],
+    "similarTags": ["kannada-romantic"]
+  },
+  {
+    "id": "zingaat-marathi",
+    "title": "Zingaat",
+    "artist": "Ajay-Atul",
+    "album": "Sairat",
+    "year": 2016,
+    "language": "Marathi",
+    "decade": "2010s",
+    "genres": ["Marathi", "Folk", "Dance Pop"],
+    "moods": ["party", "energetic", "workout", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "aata bhayachya bhayachya bhayachya jhalay zing zing zingaat",
+      "झिंग झिंग झिंगाट"
+    ],
+    "similarTags": ["marathi-dance", "ajay-atul"]
+  },
+  {
+    "id": "sairat-zaala-ji-marathi",
+    "title": "Sairat Zaala Ji",
+    "artist": "Ajay-Atul & Chinmayi Sripada",
+    "album": "Sairat",
+    "year": 2016,
+    "language": "Marathi",
+    "decade": "2010s",
+    "genres": ["Marathi", "Orchestral Romantic"],
+    "moods": ["romantic", "emotional", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "alaguj wajale nabhacha gaala re sairat zaala ji",
+      "सैराट झालं जी"
+    ],
+    "similarTags": ["marathi-romantic", "ajay-atul"]
+  },
+  {
+    "id": "tajdar-e-haram-urdu",
+    "title": "Tajdar-e-Haram",
+    "artist": "Atif Aslam",
+    "album": "Coke Studio Season 8",
+    "year": 2015,
+    "language": "Urdu",
+    "decade": "2010s",
+    "genres": ["Urdu", "Qawwali", "Sufi", "Devotional"],
+    "moods": ["sufi", "peaceful", "emotional", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "qismat mein meri chain se jeena likh de",
+      "tajdar e haram ho nigaah e karam",
+      "تاجدار حرم ہو نگاہ کرم"
+    ],
+    "similarTags": ["sufi-qawwali", "coke-studio", "urdu-sufi"]
+  },
+  {
+    "id": "afreen-afreen-urdu",
+    "title": "Afreen Afreen",
+    "artist": "Rahat Fateh Ali Khan & Momina Mustehsan",
+    "album": "Coke Studio Season 9",
+    "year": 2016,
+    "language": "Urdu",
+    "decade": "2010s",
+    "genres": ["Urdu", "Sufi", "Acoustic", "Ghazal"],
+    "moods": ["romantic", "sufi", "chill", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "husn e janaan ki tareef mumkin nahi",
+      "afreen afreen tu bhi dekhe agar to kahe hum nasheen",
+      "آفریں آفریں تو بھی دیکھے اگر"
+    ],
+    "similarTags": ["urdu-sufi", "coke-studio"]
+  },
+  {
+    "id": "aigiri-nandini-sanskrit",
+    "title": "Aigiri Nandini (Mahishasura Mardini Stotram)",
+    "artist": "Traditional / Rajalakshmee Sanjay",
+    "album": "Sacred Sanskrit Chants",
+    "year": 2015,
+    "language": "Sanskrit",
+    "decade": "classic",
+    "genres": ["Sanskrit", "Devotional", "Classical"],
+    "moods": ["devotional", "sufi", "motivational", "peaceful"],
+    "underrated": false,
+    "lyricSnippets": [
+      "aigiri nandini nandita medini vishwa vinodini nandinute",
+      "अयि गिरि नन्दिनि नन्दित मेदिनि विश्व विनोदिनि नन्दिनुते"
+    ],
+    "similarTags": ["sanskrit-devotional", "classical"]
+  },
+  {
+    "id": "shiv-tandav-stotram",
+    "title": "Shiv Tandav Stotram",
+    "artist": "Shankar Mahadevan",
+    "album": "Sacred Sanskrit Stotras",
+    "year": 2012,
+    "language": "Sanskrit",
+    "decade": "2010s",
+    "genres": ["Sanskrit", "Devotional", "Classical"],
+    "moods": ["devotional", "energetic", "motivational"],
+    "underrated": false,
+    "lyricSnippets": [
+      "jata tavi galaj jala pravaha pavitasthale",
+      "जटाटवीगलज्जलप्रवाहपावितस्थले"
+    ],
+    "similarTags": ["sanskrit-devotional"]
+  },
+  {
+    "id": "bailando-spanish",
+    "title": "Bailando",
+    "artist": "Enrique Iglesias feat. Descemer Bueno & Gente de Zona",
+    "album": "Sex and Love",
+    "year": 2014,
+    "language": "Spanish",
+    "decade": "2010s",
+    "genres": ["Spanish", "Latin Pop", "Dance Pop"],
+    "moods": ["party", "energetic", "happy", "romantic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "yo te miro y se me corta la respiracion",
+      "bailando bailando tu cuerpo y el mio llenando el vacio"
+    ],
+    "similarTags": ["latin-pop", "spanish-dance"]
+  },
+  {
+    "id": "derniere-danse-french",
+    "title": "Dernière danse",
+    "artist": "Indila",
+    "album": "Mini World",
+    "year": 2013,
+    "language": "French",
+    "decade": "2010s",
+    "genres": ["French", "Chanson Pop", "Pop"],
+    "moods": ["dramatic", "sad", "chill", "emotional"],
+    "underrated": false,
+    "lyricSnippets": [
+      "oh ma douce souffrance pourquoi s acharner tu recommences",
+      "je remue le ciel le jour la nuit je danse avec le vent la pluie"
+    ],
+    "similarTags": ["french-pop"]
+  },
+  {
+    "id": "dynamite-bts-korean",
+    "title": "Dynamite",
+    "artist": "BTS",
+    "album": "BE",
+    "year": 2020,
+    "language": "Korean (K-Pop)",
+    "decade": "2020s",
+    "genres": ["Korean (K-Pop)", "Disco Pop", "Dance Pop"],
+    "moods": ["happy", "party", "energetic", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "cause i i i'm in the stars tonight",
+      "shining through the city with a little funk and soul"
+    ],
+    "similarTags": ["kpop", "disco-pop"]
+  },
+  {
+    "id": "spring-day-bts-korean",
+    "title": "Spring Day (봄날)",
+    "artist": "BTS",
+    "album": "You Never Walk Alone",
+    "year": 2017,
+    "language": "Korean (K-Pop)",
+    "decade": "2010s",
+    "genres": ["Korean (K-Pop)", "Pop Rock", "Ballad"],
+    "moods": ["sad", "emotional", "nostalgic", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "보고 싶다 이렇게 말하니까 더 보고 싶다",
+      "bogo sipda ireoke malhanikka deo bogo sipda"
+    ],
+    "similarTags": ["kpop", "emotional-ballad"]
+  },
+  {
+    "id": "gangnam-style-psy",
+    "title": "Gangnam Style (강남스타일)",
+    "artist": "PSY",
+    "album": "Psy 6 (Six Rules)",
+    "year": 2012,
+    "language": "Korean (K-Pop)",
+    "decade": "2010s",
+    "genres": ["Korean (K-Pop)", "Dance Pop", "Electronic"],
+    "moods": ["party", "energetic", "workout", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "oppan gangnam style",
+      "오빤 강남스타일 낮에는 따사로운 인간적인 여자"
+    ],
+    "similarTags": ["kpop", "party"]
+  },
+  {
+    "id": "lemon-kenshi-japanese",
+    "title": "Lemon",
+    "artist": "Kenshi Yonezu",
+    "album": "Stray Sheep",
+    "year": 2018,
+    "language": "Japanese",
+    "decade": "2010s",
+    "genres": ["Japanese", "J-Pop", "Ballad"],
+    "moods": ["sad", "emotional", "rainy", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "夢ならばどれほどよかったでしょう",
+      "yume naraba dore hodo yokatta deshou"
+    ],
+    "similarTags": ["jpop", "emotional-ballad"]
+  },
+  {
+    "id": "yoru-ni-kakeru-yoasobi",
+    "title": "Yoru ni Kakeru (Into the Night)",
+    "artist": "YOASOBI",
+    "album": "The Book",
+    "year": 2019,
+    "language": "Japanese",
+    "decade": "2010s",
+    "genres": ["Japanese", "J-Pop", "Synth-Pop"],
+    "moods": ["energetic", "chill", "driving"],
+    "underrated": false,
+    "lyricSnippets": [
+      "沈むように溶けてゆくように",
+      "shizumu you ni tokete yuku you ni"
+    ],
+    "similarTags": ["jpop", "synth-pop"]
+  },
+  {
+    "id": "moon-represents-my-heart-chinese",
+    "title": "The Moon Represents My Heart (月亮代表我的心)",
+    "artist": "Teresa Teng",
+    "album": "Island of Love Songs",
+    "year": 1977,
+    "language": "Chinese",
+    "decade": "1970s",
+    "genres": ["Chinese", "Mandopop", "Classic Ballad"],
+    "moods": ["romantic", "nostalgic", "peaceful", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "你問我愛你有多深",
+      "ni wen wo ai ni you duo shen yue liang dai biao wo de xin"
+    ],
+    "similarTags": ["mandopop", "romantic-classic"]
+  },
+  {
+    "id": "tamally-maak-arabic",
+    "title": "Tamally Maak (تملي معاك)",
+    "artist": "Amr Diab",
+    "album": "Tamally Maak",
+    "year": 2000,
+    "language": "Arabic",
+    "decade": "2000s",
+    "genres": ["Arabic", "Arabic Pop", "Romantic"],
+    "moods": ["romantic", "chill", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tamally maak law hata baid anni fi albi hawak",
+      "تملي معاك ولو حتى بعيد عني في قلبي هواك"
+    ],
+    "similarTags": ["arabic-pop", "romantic"]
+  },
+  {
+    "id": "ya-lili-arabic",
+    "title": "Ya Lili",
+    "artist": "Balti feat. Hamouda",
+    "album": "Ya Lili (Single)",
+    "year": 2017,
+    "language": "Arabic",
+    "decade": "2010s",
+    "genres": ["Arabic", "Hip-Hop", "Pop"],
+    "moods": ["energetic", "chill", "groove"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ya lili ya lila wesh bash nashki lik yamma",
+      "يا ليلي يا ليلة وش باش نشكي لك يما"
+    ],
+    "similarTags": ["arabic-pop", "hip-hop"]
+  },
+  {
+    "id": "chhap-tilak-hindi-urdu",
+    "title": "Chhap Tilak Sab Cheeni",
+    "artist": "Abida Parveen & Rahat Fateh Ali Khan",
+    "album": "Coke Studio Season 7",
+    "year": 2014,
+    "language": "Hindi & Urdu",
+    "decade": "2010s",
+    "genres": ["Sufi", "Qawwali", "Hindi & Urdu"],
+    "moods": ["sufi", "devotional", "peaceful", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "chhap tilak sab cheeni re mose naina milayike",
+      "छाप तिलक सब छीनी रे मोसे नैना मिलाइके",
+      "چھاپ تلک سب چھینی رے موسے نینا ملائیکے"
+    ],
+    "similarTags": ["sufi-qawwali", "coke-studio", "hindi-urdu"]
+  },
+  {
+    "id": "mere-rashke-qamar-hindi-urdu",
+    "title": "Mere Rashke Qamar",
+    "artist": "Nusrat Fateh Ali Khan & Rahat Fateh Ali Khan",
+    "album": "Baadshaho / Qawwali Classics",
+    "year": 2017,
+    "language": "Hindi & Urdu",
+    "decade": "2010s",
+    "genres": ["Qawwali", "Sufi", "Bollywood", "Hindi & Urdu"],
+    "moods": ["romantic", "sufi", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "mere rashke qamar tune pehli nazar jab nazar se milayi maza aa gaya",
+      "मेरे रश्के क़मर तूने पहली नज़र",
+      "میرے رشک قمر تو نے پہلی نظر"
+    ],
+    "similarTags": ["qawwali", "hindi-urdu", "romantic"]
+  },
+  {
+    "id": "tum-ko-dekha-to-hindi-urdu",
+    "title": "Tum Ko Dekha To Yeh Khayal Aaya",
+    "artist": "Jagjit Singh & Chitra Singh",
+    "album": "Saath Saath",
+    "year": 1982,
+    "language": "Hindi & Urdu",
+    "decade": "1980s",
+    "genres": ["Ghazal", "Bollywood", "Hindi & Urdu"],
+    "moods": ["romantic", "nostalgic", "chill", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tum ko dekha to yeh khayal aaya zindagi dhoop tum ghana saya",
+      "तुम को देखा तो ये ख़याल आया"
+    ],
+    "similarTags": ["ghazal", "jagjit-singh", "hindi-urdu"]
+  },
+  {
+    "id": "ranjish-hi-sahi-urdu",
+    "title": "Ranjish Hi Sahi",
+    "artist": "Mehdi Hassan / Ali Sethi",
+    "album": "Classic Urdu Ghazals / Coke Studio",
+    "year": 1974,
+    "language": "Urdu",
+    "decade": "classic",
+    "genres": ["Ghazal", "Urdu", "Classical"],
+    "moods": ["sad", "rainy", "nostalgic", "study"],
+    "underrated": false,
+    "lyricSnippets": [
+      "ranjish hi sahi dil hi dukhane ke liye aa",
+      "aa phir se mujhe chhod ke jaane ke liye aa",
+      "رنجش ہی سہی دل ہی دکھانے کے لیے آ"
+    ],
+    "similarTags": ["ghazal", "urdu-classic"]
+  },
+  {
+    "id": "kahani-suno-urdu",
+    "title": "Kahani Suno 2.0",
+    "artist": "Kaifi Khalil",
+    "album": "Kahani Suno 2.0 (Single)",
+    "year": 2022,
+    "language": "Urdu",
+    "decade": "2020s",
+    "genres": ["Urdu", "Acoustic", "Pop"],
+    "moods": ["sad", "romantic", "emotional", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "kahani suno zubani suno mujhe pyaar hua tha iqraar hua tha",
+      "کہانی سنو زبانی سنو مجھے پیار ہوا تھا"
+    ],
+    "similarTags": ["urdu-pop", "sad-urdu"]
+  },
+  {
+    "id": "tu-jhoom-urdu",
+    "title": "Tu Jhoom",
+    "artist": "Naseebo Lal & Abida Parveen",
+    "album": "Coke Studio Season 14",
+    "year": 2022,
+    "language": "Urdu",
+    "decade": "2020s",
+    "genres": ["Sufi", "Urdu", "Soul"],
+    "moods": ["sufi", "peaceful", "motivational", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "jhoom jhoom jhoom tu jhoom",
+      "sab chhad ke tu jhoom",
+      "تو جھوم جھوم جھوم"
+    ],
+    "similarTags": ["coke-studio", "urdu-sufi"]
+  },
+  {
+    "id": "jhol-urdu-english",
+    "title": "Jhol",
+    "artist": "Maanu & Annural Khalid",
+    "album": "Coke Studio Season 15",
+    "year": 2024,
+    "language": "Urdu & English",
+    "decade": "2020s",
+    "genres": ["Urdu & English", "Indie", "R&B", "Acoustic"],
+    "moods": ["chill", "romantic", "groove", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "kar diya tune dil mera choor",
+      "tujhse hai aashiqi dil mein hai jhol"
+    ],
+    "similarTags": ["coke-studio", "urdu-english-fusion"]
+  },
+  {
+    "id": "afsanay-urdu-english",
+    "title": "Afsanay",
+    "artist": "Young Stunners (Talha Anjum & Talhah Yunus)",
+    "album": "Afsanay (Single)",
+    "year": 2021,
+    "language": "Urdu & English",
+    "decade": "2020s",
+    "genres": ["Hip-Hop", "Urdu & English", "Desi Rap"],
+    "moods": ["sad", "emotional", "motivational", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "likh raha hoon aaj main afsanay",
+      "mera yaar mera dushman sab jaane"
+    ],
+    "similarTags": ["desi-hiphop", "urdu-english-rap"]
+  },
+  {
+    "id": "gumaan-urdu-english",
+    "title": "Gumaan",
+    "artist": "Young Stunners (Talha Anjum & Talhah Yunus)",
+    "album": "Gumaan (Single)",
+    "year": 2020,
+    "language": "Urdu & English",
+    "decade": "2020s",
+    "genres": ["Hip-Hop", "Urdu & English", "R&B"],
+    "moods": ["sad", "romantic", "chill", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "jo tu mera humdard hai suhana har dard hai",
+      "ab bhi hai mujhko tera gumaan"
+    ],
+    "similarTags": ["desi-hiphop", "urdu-english-rap"]
+  },
+  {
+    "id": "iraaday-urdu-english",
+    "title": "Iraaday",
+    "artist": "Abdul Hannan & Rovalio",
+    "album": "Iraaday (Single)",
+    "year": 2022,
+    "language": "Urdu & English",
+    "decade": "2020s",
+    "genres": ["Indie", "Acoustic", "Urdu & English"],
+    "moods": ["romantic", "chill", "study", "warm"],
+    "underrated": true,
+    "lyricSnippets": [
+      "mere saare iraaday tujhse jude hain",
+      "you are the reason i stay"
+    ],
+    "similarTags": ["urdu-english-indie", "acoustic"]
+  },
+  {
+    "id": "kabira-naina-mashup",
+    "title": "Kabira / Naina (T-Series Mixtape)",
+    "artist": "Neha Kakkar & Mohammed Irfan",
+    "album": "T-Series Mixtape",
+    "year": 2017,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Mashup", "Bollywood", "Acoustic"],
+    "moods": ["romantic", "chill", "nostalgic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "re kabira maan ja naina jo saanjhe khwab dekhte the",
+      "kaisi teri khudgarzi naina nu lagiyan ve"
+    ],
+    "similarTags": ["tseries-mixtape", "bollywood-mashup"]
+  },
+  {
+    "id": "tose-naina-tum-jo-aaye-mashup",
+    "title": "Tose Naina / Tum Jo Aaye (T-Series Mixtape)",
+    "artist": "Armaan Malik & Tulsi Kumar",
+    "album": "T-Series Mixtape",
+    "year": 2017,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Mashup", "Bollywood", "Romantic"],
+    "moods": ["romantic", "chill", "warm"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tose naina jab se mile tum jo aaye zindagi mein baat ban gayi",
+      "ban gaye silsile tose naina"
+    ],
+    "similarTags": ["tseries-mixtape", "bollywood-mashup"]
+  },
+  {
+    "id": "tu-jo-mila-raabta-mashup",
+    "title": "Tu Jo Mila / Raabta (T-Series Mixtape)",
+    "artist": "Jubin Nautiyal & Shirley Setia",
+    "album": "T-Series Mixtape",
+    "year": 2017,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Mashup", "Bollywood", "Romantic"],
+    "moods": ["romantic", "happy", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "tu jo mila lo ho gaya main qaabil kehte hain khuda ne",
+      "kuch toh hai tujhse raabta tu jo mila"
+    ],
+    "similarTags": ["tseries-mixtape", "bollywood-mashup"]
+  },
+  {
+    "id": "sun-raha-hai-rozana-mashup",
+    "title": "Sun Raha Hai / Rozana (T-Series Mixtape)",
+    "artist": "Shreya Ghoshal",
+    "album": "T-Series Mixtape",
+    "year": 2017,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Mashup", "Bollywood", "Romantic"],
+    "moods": ["romantic", "sad", "chill", "rainy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "sun raha hai na tu rozana main sochun yahi",
+      "apne karam ki kar adayein rozana"
+    ],
+    "similarTags": ["tseries-mixtape", "bollywood-mashup"]
+  },
+  {
+    "id": "samjhawan-ki-samjhaiye-mashup",
+    "title": "Samjhawan / Ki Samjhaiye (T-Series Mixtape Punjabi)",
+    "artist": "Guru Randhawa & Shruti Pathak",
+    "album": "T-Series Mixtape Punjabi",
+    "year": 2018,
+    "language": "Punjabi",
+    "decade": "2010s",
+    "genres": ["Mashup", "Punjabi", "Romantic"],
+    "moods": ["romantic", "sad", "chill"],
+    "underrated": false,
+    "lyricSnippets": [
+      "main tainu samjhawan ki ki samjhaiye sajna ve",
+      "na tere bina lagda jee samjhawan"
+    ],
+    "similarTags": ["punjabi-mashup", "tseries-mixtape"]
+  },
+  {
+    "id": "closer-kabira-mashup",
+    "title": "Closer / Kabira (English-Hindi Mashup)",
+    "artist": "Vidya Vox & Casey Breves",
+    "album": "Mashup Singles",
+    "year": 2016,
+    "language": "Urdu & English",
+    "decade": "2010s",
+    "genres": ["Mashup", "Pop", "Fusion"],
+    "moods": ["chill", "romantic", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "so baby pull me closer kaisi teri khudgarzi",
+      "re kabira maan ja pull me closer in the backseat of your rover"
+    ],
+    "similarTags": ["english-hindi-mashup", "fusion-mashup"]
+  },
+  {
+    "id": "breakup-mashup-chetas",
+    "title": "The Breakup Mashup",
+    "artist": "DJ Kiran Kamath",
+    "album": "Bollywood Mashups",
+    "year": 2016,
+    "language": "Hindi",
+    "decade": "2010s",
+    "genres": ["Mashup", "Dance Pop", "Party"],
+    "moods": ["party", "energetic", "sad"],
+    "underrated": false,
+    "lyricSnippets": [
+      "channa mereya mereya ae dil hai mushkil",
+      "the breakup mashup dj kiran kamath"
+    ],
+    "similarTags": ["bollywood-mashup", "party-mashup"]
+  },
+  {
+    "id": "love-mashup-dj-chetas",
+    "title": "Bollywood Love Mashup",
+    "artist": "DJ Chetas",
+    "album": "Bollywood Dance Mashups",
+    "year": 2019,
+    "language": "Hindi & Urdu",
+    "decade": "2010s",
+    "genres": ["Mashup", "Dance Pop", "Bollywood"],
+    "moods": ["party", "romantic", "energetic", "workout"],
+    "underrated": false,
+    "lyricSnippets": [
+      "main tera main tera tu hi yaar mera",
+      "bollywood love mashup dj chetas"
+    ],
+    "similarTags": ["bollywood-mashup", "party-mashup"]
+  },
+  {
+    "id": "bella-ciao-other",
+    "title": "Bella Ciao",
+    "artist": "Modena City Ramblers / Traditional",
+    "album": "Italian Folk Classics",
+    "year": 1965,
+    "language": "Other Languages",
+    "decade": "classic",
+    "genres": ["Italian", "Folk"],
+    "moods": ["energetic", "motivational", "classic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "una mattina mi son svegliato o bella ciao bella ciao bella ciao ciao ciao"
+    ],
+    "similarTags": ["world-folk", "italian"]
+  },
+  {
+    "id": "ai-se-eu-te-pego-other",
+    "title": "Ai Se Eu Te Pego",
+    "artist": "Michel Teló",
+    "album": "Na Balada",
+    "year": 2011,
+    "language": "Other Languages",
+    "decade": "2010s",
+    "genres": ["Portuguese", "Latin Pop", "Dance Pop"],
+    "moods": ["party", "happy", "energetic"],
+    "underrated": false,
+    "lyricSnippets": [
+      "nossa nossa assim voce me mata ai se eu te pego ai ai se eu te pego"
+    ],
+    "similarTags": ["world-pop", "portuguese"]
+  },
+  {
+    "id": "99-luftballons-other",
+    "title": "99 Luftballons",
+    "artist": "Nena",
+    "album": "Nena",
+    "year": 1983,
+    "language": "Other Languages",
+    "decade": "1980s",
+    "genres": ["German", "Synth-Pop", "Rock"],
+    "moods": ["energetic", "nostalgic", "happy"],
+    "underrated": false,
+    "lyricSnippets": [
+      "hast du etwas zeit fur mich dann singe ich ein lied fur dich"
+    ],
+    "similarTags": ["world-rock", "german"]
+  }
+]
+

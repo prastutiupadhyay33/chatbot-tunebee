@@ -1,0 +1,6 @@
+{
+  "name": "TuneBee",
+  "description": "TuneBee is a free, interactive music knowledge assistant featuring lyrics-based song identification, music recommendations, an independent music quiz, music search via iTunes & MusicBrainz, and an interactive music education library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "music-theory",
+    "title": "Music Theory: Scales, Intervals & Chords",
+    "keywords": ["music theory", "scale", "scales", "major", "minor", "chord", "chords", "interval", "intervals", "circle of fifths", "key signature", "modes", "dorian", "lydian", "sargam", "swara", "thaat", "सप्तक", "संगीत सिद्धांत"],
+    "summary": "Music theory explains how pitches organize into scales, intervals, and chords to create melody and harmony.",
+    "explanation": "At its core, Western music theory divides an octave into 12 semitones. A Major scale follows the step pattern Whole–Whole–Half–Whole–Whole–Whole–Half (C–D–E–F–G–A–B), producing a bright, resolved sound (matching Hindustani Bilawal Thaat). A Natural Minor scale lowers the 3rd, 6th, and 7th degrees (C–D–Eb–F–G–Ab–Bb), creating a reflective character (matching Asavari Thaat). Stacking alternating scale notes creates triads (1–3–5): a Major triad (4 + 3 semitones) sounds stable, while a Minor triad (3 + 4 semitones) feels inward.",
+    "examples": [
+      "C Major Triad: C – E – G (used in bright pop and folk progressions).",
+      "Kalyan Thaat / Lydian Mode: Sa–Re–Ga–Ma#(Tivra)–Pa–Dha–Ni, the parent scale of Raag Yaman.",
+      "I–V–vi–IV progression in C Major: C – G – Am – F."
+    ],
+    "followUpSuggestions": ["Explain the Circle of Fifths", "Compare Major and Minor chords", "How do Hindustani Thaats relate to Western modes?"]
+  },
+  {
+    "id": "rhythm-and-tempo",
+    "title": "Rhythm, Tempo, Meter & Talas",
+    "keywords": ["rhythm", "tempo", "bpm", "beat", "beats", "meter", "time signature", "4/4", "3/4", "6/8", "syncopation", "polyrhythm", "tala", "taal", "teental", "dadra", "kaharwa", "adi tala", "sam", "ताल", "लय"],
+    "summary": "Rhythm governs how musical events unfold in time through pulse, tempo (BPM), meter, and rhythmic cycles.",
+    "explanation": "Tempo measures speed in Beats Per Minute (BPM): 60–80 BPM feels relaxed, while 120–135 BPM drives dance and workout tracks. Time signatures group beats into bars—4/4 has four quarter-note beats per bar (rock, pop, hip-hop), while 3/4 creates a waltz sway. Syncopation places accents between main beats for groove. In Indian classical music, rhythm is cyclic rather than linear: a Tala repeats a fixed beat count (Matras), returning always to beat 1, called 'Sam'.",
+    "examples": [
+      "Teental (Hindustani): 16 beats divided into 4+4+4+4 with 'Khali' (empty wave) on beat 9.",
+      "Adi Tala (Carnatic): 8 beats divided 4+2+2.",
+      "Backbeat in 4/4: Snare drum hits on beats 2 and 4."
+    ],
+    "followUpSuggestions": ["What is syncopation?", "Explain Teental vs Dadra Taal", "How does BPM affect genre feel?"]
+  },
+  {
+    "id": "melody-and-harmony",
+    "title": "Melody & Harmony",
+    "keywords": ["melody", "harmony", "consonance", "dissonance", "counterpoint", "chord progression", "cadence", "bassline", "arpeggio", "phrasing", "contour", "राग", "सुर"],
+    "summary": "Melody is the horizontal singable line of notes over time, while harmony is the vertical layering of pitches sounding together.",
+    "explanation": "A strong melody balances stepwise motion (moving to adjacent scale notes) with memorable leaps, arranged in call-and-response phrases (antecedent and consequent). Harmony supports melody either through chord progressions (Western pop, jazz, classical) or through a continuous tonal drone (Sa–Pa tanpura in Indian classical music), where tension comes from how each melodic note relates to the unwavering tonic.",
+    "examples": [
+      "ii–V–I Cadence in Jazz (Dm7 → G7 → Cmaj7): creates smooth harmonic pull back to home.",
+      "Stepwise vs Leap: 'Somewhere Over the Rainbow' opens with a dramatic octave leap followed by gentle steps."
+    ],
+    "followUpSuggestions": ["Why do some chords sound tense and others resolved?", "What is counterpoint?"]
+  },
+  {
+    "id": "musical-instruments",
+    "title": "Musical Instruments & Sound Production",
+    "keywords": ["instrument", "instruments", "guitar", "piano", "violin", "sitar", "tabla", "bansuri", "flute", "drums", "saxophone", "trumpet", "santoor", "harmonium", "mridangam", "acoustics", "tat vadya", "वाद्य"],
+    "summary": "Instruments produce sound by exciting vibrations in strings, air columns, tensioned membranes, solid bodies, or electronic circuits.",
+    "explanation": "Organology (and India's ancient Natya Shastra) groups instruments into four acoustic families plus modern electronics: (1) Chordophones / Tat Vadya (sitar, violin, guitar) vibrate stretched strings; (2) Aerophones / Sushira Vadya (bansuri, flute, saxophone, trumpet) vibrate standing air columns; (3) Membranophones / Avanaddha Vadya (tabla, mridangam, timpani) vibrate stretched skins; (4) Idiophones / Ghana Vadya (ghatam, cymbals, marimba) vibrate the solid body itself; (5) Electrophones synthesize waveforms electronically.",
+    "examples": [
+      "Sitar: Curved 'jawari' bridge and 11–13 sympathetic strings (tarab) create shimmering overtone sustain.",
+      "Tabla: Black iron-paste 'syahi' on the drumhead organizes vibrations into a clear pitched harmonic ring."
+    ],
+    "followUpSuggestions": ["How does a violin bow sustain sound?", "Difference between Tabla and Mridangam"]
+  },
+  {
+    "id": "music-production",
+    "title": "Music Production & DAWs",
+    "keywords": ["production", "producer", "daw", "ableton", "fl studio", "logic pro", "pro tools", "midi", "synth", "synthesizer", "arrangement", "beatmaking", "sampling", "plugin", "vst", "music production"],
+    "summary": "Music production encompasses arranging, recording, programming MIDI/synthesizers, editing, mixing, and mastering inside a Digital Audio Workstation (DAW).",
+    "explanation": "A DAW (such as Logic Pro, Ableton Live, FL Studio, or Reaper) acts as a multitrack studio on a computer. Producers combine recorded audio tracks with MIDI tracks—note timing and velocity data that trigger virtual instruments or hardware synthesizers. Key processing tools include Equalization (shaping frequency balance), Compression (smoothing loud and quiet dynamics), and Spatial effects like Reverb and Delay.",
+    "examples": [
+      "Sidechain Compression: Ducking bass volume briefly whenever the kick drum hits so the low end stays punchy.",
+      "Subtractive EQ: Gently cutting 250–350 Hz muddiness on rhythm guitars to make space for lead vocals."
+    ],
+    "followUpSuggestions": ["Explain EQ vs Compression simply", "What is MIDI?", "How does mastering differ from mixing?"]
+  },
+  {
+    "id": "singing-techniques",
+    "title": "Singing Techniques & Vocal Ornamentation",
+    "keywords": ["singing", "vocal", "vocals", "voice", "breath", "vibrato", "falsetto", "chest voice", "head voice", "riaz", "riyaaz", "meend", "murki", "taan", "gamak", "harkat", "गायन"],
+    "summary": "Healthy singing combines diaphragmatic breath control, resonant vocal placement, pitch accuracy, and stylistic ornamentation.",
+    "explanation": "Vocalists balance breath pressure from the diaphragm with relaxed vocal fold closure. Chest voice gives warmth and weight in lower notes, while head voice and falsetto access lighter upper pitches; blending them smoothly forms 'mixed voice'. Stylistic ornaments vary across traditions: Western pop and classical use vibrato and melisma, whereas Indian vocalists master 'Meend' (smooth pitch glides), 'Murki' (fast delicate turns), 'Gamak' (deep oscillations), and rapid 'Taans'.",
+    "examples": [
+      "Riyaaz: Daily morning practice on sustained tonic 'Sa' (kharaj) builds pitch stability and breath endurance.",
+      "Meend: Gliding smoothly between two swaras without breaking airflow, essential in ragas and playback ballads."
+    ],
+    "followUpSuggestions": ["What is the difference between Meend and Murki?", "How does breath support improve pitch?"]
+  },
+  {
+    "id": "music-genres",
+    "title": "Music Genres & Global Styles",
+    "keywords": ["genre", "genres", "rock", "pop", "jazz", "hip hop", "hip-hop", "rap", "blues", "folk", "electronic", "edm", "sufi", "ghazal", "qawwali", "metal", "r&b", "country"],
+    "summary": "Genres classify music by rhythmic groove, harmonic language, instrumentation, vocal delivery, and cultural heritage.",
+    "explanation": "Every genre emphasizes different musical elements. Blues relies on expressive pitch bends ('blue notes') and 12-bar progressions; Jazz adds swung rhythms, extended 7th/9th/13th chords, and group improvisation; Rock centers on backbeat drums and distorted electric guitars; Hip-Hop foregrounds rhythmic vocal flow over sampled breakbeats or 808 sub-bass; Sufi and Ghazal traditions elevate poetic couplets supported by harmonium, tabla, and soaring modal melodies.",
+    "examples": [
+      "12-Bar Blues: I–I–I–I–IV–IV–I–I–V–IV–I–V, the harmonic seed of rock and R&B.",
+      "Boom-Bap Hip-Hop: Punchy kick-snare pockets around 85–95 BPM."
+    ],
+    "followUpSuggestions": ["How did Blues influence Rock and Jazz?", "What defines Sufi Qawwali music?"]
+  },
+  {
+    "id": "indian-classical-music",
+    "title": "Indian Classical Music (Hindustani & Carnatic)",
+    "keywords": ["indian classical", "hindustani", "carnatic", "raga", "raag", "yaman", "bhairav", "bhupali", "shruti", "alap", "gharana", "kriti", "khayal", "dhrupad", "tanpura", "राग", "शास्त्रीय संगीत"],
+    "summary": "Indian classical music comprises North Indian Hindustani and South Indian Carnatic traditions, both rooted in Raga (melody) and Tala (rhythm).",
+    "explanation": "A Raga is much more than a scale—it includes ascending/descending rules (Aroha/Avaroha), dominant resting notes (Vadi/Samvadi), characteristic catchphrases (Pakad), and specific microtonal ornaments. Hindustani music evolved with Khayal and Dhrupad vocal forms, Gharanas (lineages like Gwalior, Kirana, Patiala), and Pt. Bhatkhande's 10-Thaat classification. Carnatic music centers on structured compositions (Kritis by the Trinity: Tyagaraja, Dikshitar, Syama Sastri) and 72 Melakarta parent scales.",
+    "examples": [
+      "Raag Yaman: Evening raga in Kalyan Thaat featuring Tivra Ma (sharp 4th), serene and devotional.",
+      "Raag Bhairav: Dawn raga using flat Re and flat Dha (komal), solemn and meditative."
+    ],
+    "followUpSuggestions": ["Difference between Raag Yaman and Raag Bhairav", "Hindustani vs Carnatic music differences"]
+  },
+  {
+    "id": "bollywood-music-history",
+    "title": "History of Hindi Film (Bollywood) Music",
+    "keywords": ["bollywood", "hindi film music", "golden era", "naushad", "sd burman", "rd burman", "ar rahman", "lata mangeshkar", "kishore kumar", "mohammed rafi", "ilaiyaraaja", "laxmikant pyarelal"],
+    "summary": "Bollywood music evolved from 1930s–40s theatrical singing to lush 1950s–60s orchestras, 1970s funk-jazz fusion, 1990s digital soundscapes, and modern global indie pop.",
+    "explanation": "Early pioneers like Pankaj Mullick and Anil Biswas introduced orchestral arrangements to Indian cinema. The Golden Era (1950s–60s)—led by Naushad, S.D. Burman, Shankar-Jaikishan, Madan Mohan, and voices like Lata Mangeshkar and Mohammed Rafi—wove classical ragas and folk tunes into timeless melodies. In the 1970s, R.D. Burman and Kishore Kumar fused surf rock, Latin percussion, and funk. In the 1990s, A.R. Rahman transformed Indian studio production with digital synthesizers, spatial mixing, and layered world percussion.",
+    "examples": [
+      "Guide (1965, S.D. Burman): Masterwork blending Rajasthani folk and classical ragas.",
+      "Roja (1992) & Dil Se.. (1998, A.R. Rahman): Landmark shift in digital orchestration and ambient sound design."
+    ],
+    "followUpSuggestions": ["How did R.D. Burman modernize Hindi film music?", "Why was Roja (1992) a turning point?"]
+  },
+  {
+    "id": "western-music-history",
+    "title": "Western Music History",
+    "keywords": ["western music", "baroque", "classical era", "romantic era", "bach", "mozart", "beethoven", "chopin", "renaissance", "symphony", "sonata", "fugue", "jazz history"],
+    "summary": "Western art and popular music progressed from medieval monophony and Baroque counterpoint to Classical symphonies, Romantic expression, and 20th-century recorded genres.",
+    "explanation": "The Baroque era (1600–1750, J.S. Bach, Vivaldi) established tonal harmony and polyphonic fugues. The Classical era (1750–1820, Mozart, Haydn, early Beethoven) prized balanced phrasing and Sonata Form. The Romantic era (1820–1900, Beethoven, Chopin, Tchaikovsky) expanded orchestral color and personal emotion. In the 20th century, African American traditions birthed Blues, Jazz, Soul, and Hip-Hop, while magnetic tape and electronic synthesis reshaped global pop and rock.",
+    "examples": [
+      "J.S. Bach's Well-Tempered Clavier proved keyboard music could modulate smoothly across all 24 major and minor keys.",
+      "Miles Davis's Kind of Blue (1959) shifted jazz from dense chord changes toward spacious modal improvisation."
+    ],
+    "followUpSuggestions": ["What is Sonata Form?", "How did Beethoven bridge Classical and Romantic eras?"]
+  },
+  {
+    "id": "recording-and-mixing-basics",
+    "title": "Recording, Mixing & Mastering Basics",
+    "keywords": ["recording", "mixing", "mastering", "microphone", "condenser", "dynamic mic", "gain staging", "phase", "panning", "lufs", "loudness", "headroom", "audio interface", "acoustic treatment"],
+    "summary": "Clean recording and mixing rely on proper mic placement, healthy gain staging, balanced frequency space, and controlled dynamic range.",
+    "explanation": "Tracking begins with selecting the right microphone—Dynamic mics handle loud sources like drums and guitar amps, while sensitive Condenser mics capture vocal nuance and acoustic detail. Engineers set gain staging so peaks sit around -12 to -6 dBFS, leaving headroom without digital clipping. Mixing balances levels, stereo panning, EQ carving, compression, and reverb depth. Mastering applies subtle final EQ, bus compression, and limiting to meet streaming loudness targets (around -14 LUFS integrated).",
+    "examples": [
+      "Cardioid Polar Pattern: Rejects sound arriving from the back of the mic, reducing room echo.",
+      "Phase Check: Flipping polarity or aligning multi-mic drum tracks prevents hollow thinness."
+    ],
+    "followUpSuggestions": ["Dynamic vs Condenser microphone", "What is LUFS loudness normalization?"]
+  }
+]

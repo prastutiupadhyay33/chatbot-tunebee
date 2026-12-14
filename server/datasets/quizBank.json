@@ -1,0 +1,514 @@
+[
+  {
+    "id": "bolly-1",
+    "category": "Bollywood music",
+    "question": "Which A.R. Rahman soundtrack famously blended Sufi poetry with a song filmed atop a moving train?",
+    "options": ["Dil Se..", "Lagaan", "Taal", "Rangeela"],
+    "correctAnswer": "Dil Se..",
+    "explanation": "'Chaiyya Chaiyya' from Dil Se.. (1998) drew from Baba Bulleh Shah's Sufi verse 'Tere Ishq Nachaya' and was picturized on top of a moving Nilgiri Mountain Railway train."
+  },
+  {
+    "id": "bolly-2",
+    "category": "Bollywood music",
+    "question": "Who composed the music for the 2013 romantic musical drama Aashiqui 2, featuring 'Tum Hi Ho'?",
+    "options": ["Mithoon, Jeet Gannguli & Ankit Tiwari", "Pritam", "Vishal-Shekhar", "Shankar-Ehsaan-Loy"],
+    "correctAnswer": "Mithoon, Jeet Gannguli & Ankit Tiwari",
+    "explanation": "Mithoon wrote and composed 'Tum Hi Ho', while Jeet Gannguli and Ankit Tiwari composed the remaining tracks on the Aashiqui 2 album."
+  },
+  {
+    "id": "bolly-3",
+    "category": "Bollywood music",
+    "question": "Which composer created the critically acclaimed folk-acoustic soundtrack for Lootera (2013)?",
+    "options": ["Amit Trivedi", "Salim-Sulaiman", "Himesh Reshammiya", "Sajid-Wajid"],
+    "correctAnswer": "Amit Trivedi",
+    "explanation": "Amit Trivedi crafted Lootera's intimate 1950s-inspired acoustic soundscape, featuring songs like 'Monta Re' and 'Sawaar Loon'."
+  },
+  {
+    "id": "bolly-4",
+    "category": "Bollywood music",
+    "question": "Who penned the lyrics for 'Channa Mereya' and 'Kesariya'?",
+    "options": ["Amitabh Bhattacharya", "Javed Akhtar", "Irshad Kamil", "Prasoon Joshi"],
+    "correctAnswer": "Amitabh Bhattacharya",
+    "explanation": "Lyricist Amitabh Bhattacharya collaborated with composer Pritam on both 'Channa Mereya' (2016) and 'Kesariya' (2022)."
+  },
+  {
+    "id": "bolly-5",
+    "category": "Bollywood music",
+    "question": "In the 2011 film Rockstar, which traditional spiritual form inspired the composition 'Kun Faya Kun'?",
+    "options": ["Qawwali", "Thumri", "Lavani", "Bhangra"],
+    "correctAnswer": "Qawwali",
+    "explanation": "'Kun Faya Kun' follows the communal build-up of a Qawwali gathering, opening softly before layering clapping, harmonium, and chorus vocals."
+  },
+  {
+    "id": "bolly-6",
+    "category": "Bollywood music",
+    "question": "Which trio composed the music for Dil Chahta Hai (2001) and Kal Ho Naa Ho (2003)?",
+    "options": ["Shankar-Ehsaan-Loy", "Nadeem-Shravan", "Jatin-Lalit", "Anu Malik"],
+    "correctAnswer": "Shankar-Ehsaan-Loy",
+    "explanation": "Shankar Mahadevan, Ehsaan Noorani, and Loy Mendonsa reshaped urban Bollywood music starting with Dil Chahta Hai in 2001."
+  },
+  {
+    "id": "bolly-7",
+    "category": "Bollywood music",
+    "question": "Who sang the female version of 'Sunn Raha Hai' in Aashiqui 2?",
+    "options": ["Shreya Ghoshal", "Sunidhi Chauhan", "Alka Yagnik", "Kavita Krishnamurthy"],
+    "correctAnswer": "Shreya Ghoshal",
+    "explanation": "Shreya Ghoshal performed the poignant female rendition of 'Sunn Raha Hai', composed by Ankit Tiwari."
+  },
+  {
+    "id": "bolly-8",
+    "category": "Bollywood music",
+    "question": "Who composed 'Dhinka Chika' for the 2011 film Ready?",
+    "options": ["Devi Sri Prasad", "Pritam", "Sajid-Wajid", "Sohail Sen"],
+    "correctAnswer": "Devi Sri Prasad",
+    "explanation": "Devi Sri Prasad adapted his Telugu hit melody 'Ringa Ringa' into 'Dhinka Chika' for Ready (2011)."
+  },
+  {
+    "id": "eng-1",
+    "category": "English music",
+    "question": "Which Queen album features the multi-section rock suite 'Bohemian Rhapsody'?",
+    "options": ["A Night at the Opera", "News of the World", "The Game", "Sheer Heart Attack"],
+    "correctAnswer": "A Night at the Opera",
+    "explanation": "Released in 1975 on A Night at the Opera, 'Bohemian Rhapsody' famously omitted a traditional chorus."
+  },
+  {
+    "id": "eng-2",
+    "category": "English music",
+    "question": "Which 2017 album by Ed Sheeran includes both 'Shape of You' and 'Perfect'?",
+    "options": ["÷ (Divide)", "× (Multiply)", "+ (Plus)", "= (Equals)"],
+    "correctAnswer": "÷ (Divide)",
+    "explanation": "Ed Sheeran's third studio album '÷' (Divide) broke global streaming records in 2017."
+  },
+  {
+    "id": "eng-3",
+    "category": "English music",
+    "question": "Which synth-pop hit by The Weeknd appears on the 2020 album After Hours?",
+    "options": ["Blinding Lights", "Starboy", "Can't Feel My Face", "The Hills"],
+    "correctAnswer": "Blinding Lights",
+    "explanation": "'Blinding Lights' drew heavily on 1980s analog synthesizer textures and became one of the longest-charting singles in Billboard history."
+  },
+  {
+    "id": "eng-4",
+    "category": "English music",
+    "question": "Coldplay's breakout single 'Yellow' was released on which debut studio album?",
+    "options": ["Parachutes", "A Rush of Blood to the Head", "X&Y", "Viva la Vida"],
+    "correctAnswer": "Parachutes",
+    "explanation": "Parachutes (2000) introduced Coldplay's atmospheric acoustic-rock sound worldwide."
+  },
+  {
+    "id": "eng-5",
+    "category": "English music",
+    "question": "Which Beatles album was recorded using the solid-state EMI TG12345 console and featured a Moog synthesizer?",
+    "options": ["Abbey Road", "Please Please Me", "Rubber Soul", "Help!"],
+    "correctAnswer": "Abbey Road",
+    "explanation": "Abbey Road (1969) showcased George Harrison's Moog synthesizer work on songs like 'Here Comes the Sun' and 'Because'."
+  },
+  {
+    "id": "eng-6",
+    "category": "English music",
+    "question": "Which artist recorded the piano-led heartbreak ballad 'Someone Like You' on the album 21?",
+    "options": ["Adele", "Amy Winehouse", "Norah Jones", "Sia"],
+    "correctAnswer": "Adele",
+    "explanation": "Adele and co-writer Dan Wilson recorded 'Someone Like You' with just voice and piano for her 2011 album 21."
+  },
+  {
+    "id": "eng-7",
+    "category": "English music",
+    "question": "Which 1976 Eagles song is renowned for its dual-guitar harmony solo outro?",
+    "options": ["Hotel California", "Take It Easy", "Desperado", "Peaceful Easy Feeling"],
+    "correctAnswer": "Hotel California",
+    "explanation": "Don Felder and Joe Walsh performed the harmonized twin-guitar finale on 'Hotel California' (1976)."
+  },
+  {
+    "id": "eng-8",
+    "category": "English music",
+    "question": "Which rapper wrote and performed 'Lose Yourself' for the film 8 Mile?",
+    "options": ["Eminem", "Nas", "Jay-Z", "Kendrick Lamar"],
+    "correctAnswer": "Eminem",
+    "explanation": "'Lose Yourself' (2002) became the first hip-hop song to win the Academy Award for Best Original Song."
+  },
+  {
+    "id": "old-1",
+    "category": "Old Hindi songs",
+    "question": "Who composed the haunting melody 'Lag Jaa Gale' for the 1964 film Woh Kaun Thi?",
+    "options": ["Madan Mohan", "Naushad", "O.P. Nayyar", "Khayyam"],
+    "correctAnswer": "Madan Mohan",
+    "explanation": "Madan Mohan composed 'Lag Jaa Gale' with lyrics by Raja Mehdi Ali Khan and vocals by Lata Mangeshkar."
+  },
+  {
+    "id": "old-2",
+    "category": "Old Hindi songs",
+    "question": "Which singer voiced 'Pal Pal Dil Ke Paas' (1973) and 'Yeh Shaam Mastani' (1971)?",
+    "options": ["Kishore Kumar", "Mukesh", "Manna Dey", "Hemant Kumar"],
+    "correctAnswer": "Kishore Kumar",
+    "explanation": "Kishore Kumar sang both evergreen tracks—'Pal Pal Dil Ke Paas' for Blackmail and 'Yeh Shaam Mastani' for Kati Patang."
+  },
+  {
+    "id": "old-3",
+    "category": "Old Hindi songs",
+    "question": "Who composed 'Chura Liya Hai Tumne Jo Dil Ko' for Yaadon Ki Baaraat (1973)?",
+    "options": ["R.D. Burman", "S.D. Burman", "Salil Chowdhury", "C. Ramchandra"],
+    "correctAnswer": "R.D. Burman",
+    "explanation": "R.D. Burman famously blended a glass-and-spoon clink into the rhythmic intro of 'Chura Liya Hai Tumne'."
+  },
+  {
+    "id": "old-4",
+    "category": "Old Hindi songs",
+    "question": "Which lyricist wrote 'Tujhse Naraz Nahin Zindagi' for the 1983 film Masoom?",
+    "options": ["Gulzar", "Sahir Ludhianvi", "Majrooh Sultanpuri", "Kaifi Azmi"],
+    "correctAnswer": "Gulzar",
+    "explanation": "Gulzar wrote the reflective lyrics for Masoom, set to music by R.D. Burman."
+  },
+  {
+    "id": "old-5",
+    "category": "Old Hindi songs",
+    "question": "S.D. Burman won widespread acclaim for weaving Rajasthani folk and classical ragas into which 1965 film?",
+    "options": ["Guide", "Sholay", "Pakeezah", "Deewaar"],
+    "correctAnswer": "Guide",
+    "explanation": "Guide (1965) featured iconic songs like 'Aaj Phir Jeene Ki Tamanna Hai' and 'Piya Tose Naina Laage Re'."
+  },
+  {
+    "id": "old-6",
+    "category": "Old Hindi songs",
+    "question": "Which composer duo created 'Ek Pyar Ka Nagma Hai' (Shor, 1972)?",
+    "options": ["Laxmikant-Pyarelal", "Kalyanji-Anandji", "Shankar-Jaikishan", "Husnlal-Bhagatram"],
+    "correctAnswer": "Laxmikant-Pyarelal",
+    "explanation": "Laxmikant-Pyarelal composed 'Ek Pyar Ka Nagma Hai', written by Santosh Anand and sung by Lata Mangeshkar and Mukesh."
+  },
+  {
+    "id": "old-7",
+    "category": "Old Hindi songs",
+    "question": "Which legendary playback singer is closely associated with 'Chaudhvin Ka Chand' and 'Abhi Na Jao Chhod Kar'?",
+    "options": ["Mohammed Rafi", "Talat Mahmood", "Mahendra Kapoor", "K.L. Saigal"],
+    "correctAnswer": "Mohammed Rafi",
+    "explanation": "Mohammed Rafi's expressive range defined classic tracks from the 1950s through the 1970s."
+  },
+  {
+    "id": "old-8",
+    "category": "Old Hindi songs",
+    "question": "Who composed the classical-rooted score of Mughal-e-Azam (1960)?",
+    "options": ["Naushad", "Roshan", "S.D. Burman", "Ravi"],
+    "correctAnswer": "Naushad",
+    "explanation": "Naushad drew heavily on Hindustani ragas such as Darbari Kanada and Yaman across Mughal-e-Azam."
+  },
+  {
+    "id": "new-1",
+    "category": "New Hindi songs",
+    "question": "Which 2022 film featured Arijit Singh's romantic hit 'Apna Bana Le'?",
+    "options": ["Bhediya", "Brahmastra", "Tu Jhoothi Main Makkaar", "Rocky Aur Rani Kii Prem Kahaani"],
+    "correctAnswer": "Bhediya",
+    "explanation": "'Apna Bana Le' was composed by Sachin-Jigar with lyrics by Amitabh Bhattacharya for Bhediya (2022)."
+  },
+  {
+    "id": "new-2",
+    "category": "New Hindi songs",
+    "question": "Who performed the 2020 acoustic indie hit 'Alag Aasmaan'?",
+    "options": ["Anuv Jain", "Prateek Kuhad", "Darshan Raval", "Armaan Malik"],
+    "correctAnswer": "Anuv Jain",
+    "explanation": "Singer-songwriter Anuv Jain released 'Alag Aasmaan' in 2020 with minimalist acoustic guitar accompaniment."
+  },
+  {
+    "id": "new-3",
+    "category": "New Hindi songs",
+    "question": "Which duo sang 'Pasoori' in Coke Studio Season 14 (2022)?",
+    "options": ["Ali Sethi & Shae Gill", "Atif Aslam & Momina Mustehsan", "Rahat Fateh Ali Khan & Zeb Bangash", "Bilal Saeed & Aima Baig"],
+    "correctAnswer": "Ali Sethi & Shae Gill",
+    "explanation": "Produced by Zulfiqar Jabbar Khan (Xulfi), 'Pasoori' blended Punjabi folk phrases with electronic reggaeton groove."
+  },
+  {
+    "id": "new-4",
+    "category": "New Hindi songs",
+    "question": "Who sang 'Raataan Lambiyan' alongside Asees Kaur in Shershaah (2021)?",
+    "options": ["Jubin Nautiyal", "Arijit Singh", "B Praak", "Stebin Ben"],
+    "correctAnswer": "Jubin Nautiyal",
+    "explanation": "Tanishk Bagchi composed 'Raataan Lambiyan', sung by Jubin Nautiyal and Asees Kaur."
+  },
+  {
+    "id": "new-5",
+    "category": "New Hindi songs",
+    "question": "Which Indian indie rock band released 'Choo Lo' on their debut album Aalas Ka Pedh?",
+    "options": ["The Local Train", "Parvaaz", "Indian Ocean", "When Chai Met Toast"],
+    "correctAnswer": "The Local Train",
+    "explanation": "The Local Train released Aalas Ka Pedh in 2015, with 'Choo Lo' becoming a modern Hindi indie rock staple."
+  },
+  {
+    "id": "new-6",
+    "category": "New Hindi songs",
+    "question": "Who composed 'Shayad' for the 2020 film Love Aaj Kal?",
+    "options": ["Pritam", "Vishal-Shekhar", "Amaal Mallik", "Mithoon"],
+    "correctAnswer": "Pritam",
+    "explanation": "Pritam composed 'Shayad' with lyrics by Irshad Kamil and vocals by Arijit Singh."
+  },
+  {
+    "id": "new-7",
+    "category": "New Hindi songs",
+    "question": "Which singer voiced 'Teri Mitti' for the 2019 film Kesari?",
+    "options": ["B Praak", "Sukhwinder Singh", "Javed Ali", "Kailash Kher"],
+    "correctAnswer": "B Praak",
+    "explanation": "B Praak sang 'Teri Mitti', composed by Arko Pravo Mukherjee with lyrics by Manoj Muntashir."
+  },
+  {
+    "id": "new-8",
+    "category": "New Hindi songs",
+    "question": "Which playback singer performed 'Ghungroo' alongside Shilpa Rao in War (2019)?",
+    "options": ["Arijit Singh", "Benny Dayal", "Nakash Aziz", "Vishal Dadlani"],
+    "correctAnswer": "Arijit Singh",
+    "explanation": "Vishal-Shekhar composed the disco-funk groove 'Ghungroo', sung by Arijit Singh and Shilpa Rao."
+  },
+  {
+    "id": "art-1",
+    "category": "Music artists",
+    "question": "Which Carnatic vocalist became the first musician to receive India's highest civilian honor, the Bharat Ratna?",
+    "options": ["M.S. Subbulakshmi", "Pt. Bhimsen Joshi", "Ustad Bismillah Khan", "Lata Mangeshkar"],
+    "correctAnswer": "M.S. Subbulakshmi",
+    "explanation": "M.S. Subbulakshmi was awarded the Bharat Ratna in 1998 for her lifelong contribution to Carnatic music."
+  },
+  {
+    "id": "art-2",
+    "category": "Music artists",
+    "question": "Which tabla maestro co-founded the pioneering Indo-jazz acoustic ensemble Shakti with John McLaughlin?",
+    "options": ["Ustad Zakir Hussain", "Ustad Alla Rakha", "Pt. Kishan Maharaj", "Pt. Anindo Chatterjee"],
+    "correctAnswer": "Ustad Zakir Hussain",
+    "explanation": "Ustad Zakir Hussain joined John McLaughlin, L. Shankar, and Vikku Vinayakram in Shakti in the 1970s."
+  },
+  {
+    "id": "art-3",
+    "category": "Music artists",
+    "question": "Which jazz trumpeter led the landmark modal jazz album Kind of Blue (1959)?",
+    "options": ["Miles Davis", "Dizzy Gillespie", "Chet Baker", "Wynton Marsalis"],
+    "correctAnswer": "Miles Davis",
+    "explanation": "Miles Davis assembled John Coltrane, Cannonball Adderley, Bill Evans, Paul Chambers, and Jimmy Cobb on Kind of Blue."
+  },
+  {
+    "id": "art-4",
+    "category": "Music artists",
+    "question": "Who is celebrated for bringing the sitar to global concert stages and collaborating with violinist Yehudi Menuhin?",
+    "options": ["Pt. Ravi Shankar", "Ustad Vilayat Khan", "Ustad Amjad Ali Khan", "Pt. Nikhil Banerjee"],
+    "correctAnswer": "Pt. Ravi Shankar",
+    "explanation": "Pt. Ravi Shankar and Yehudi Menuhin recorded the Grammy-winning album West Meets East (1967)."
+  },
+  {
+    "id": "art-5",
+    "category": "Music artists",
+    "question": "Which hip-hop producer pioneered unquantized micro-timing ('drunk' beat feel) on the album Donuts?",
+    "options": ["J Dilla", "Dr. Dre", "Timbaland", "Pharrell Williams"],
+    "correctAnswer": "J Dilla",
+    "explanation": "J Dilla released Donuts in 2006; his off-grid MPC timing transformed modern hip-hop and neo-soul drumming."
+  },
+  {
+    "id": "art-6",
+    "category": "Music artists",
+    "question": "Which Baroque composer authored The Well-Tempered Clavier and the Brandenburg Concertos?",
+    "options": ["Johann Sebastian Bach", "Antonio Vivaldi", "Wolfgang Amadeus Mozart", "Franz Schubert"],
+    "correctAnswer": "Johann Sebastian Bach",
+    "explanation": "J.S. Bach (1685–1750) mastered counterpoint and wrote across every major Baroque instrumental and choral form."
+  },
+  {
+    "id": "art-7",
+    "category": "Music artists",
+    "question": "Which Indian musicologist standardized Hindustani ragas into the 10-Thaat system in the early 20th century?",
+    "options": ["Pt. Vishnu Narayan Bhatkhande", "Pt. Vishnu Digambar Paluskar", "Tansen", "Amir Khusrau"],
+    "correctAnswer": "Pt. Vishnu Narayan Bhatkhande",
+    "explanation": "V.N. Bhatkhande published Hindustani Sangeet Paddhati, classifying ragas under ten parent Thaats."
+  },
+  {
+    "id": "art-8",
+    "category": "Music artists",
+    "question": "Which iconic soul singer brought gospel phrasing to classics like 'Respect' and '(You Make Me Feel Like) A Natural Woman'?",
+    "options": ["Aretha Franklin", "Etta James", "Nina Simone", "Whitney Houston"],
+    "correctAnswer": "Aretha Franklin",
+    "explanation": "Known as the Queen of Soul, Aretha Franklin began singing and playing piano in her father's Detroit church."
+  },
+  {
+    "id": "theo-1",
+    "category": "Music theory",
+    "question": "How many semitones separate the root and the fifth in a standard Perfect 5th interval?",
+    "options": ["7 semitones", "5 semitones", "4 semitones", "12 semitones"],
+    "correctAnswer": "7 semitones",
+    "explanation": "From C to G is 7 semitones (for example, C–C#–D–D#–E–F–F#–G), forming the backbone of power chords and fifths."
+  },
+  {
+    "id": "theo-2",
+    "category": "Music theory",
+    "question": "Which note distinguishes Hindustani Kalyan Thaat (and Western Lydian mode) from the Major scale?",
+    "options": ["Raised sharp 4th (Tivra Madhyam)", "Flatted 3rd (Komal Gandhar)", "Flatted 7th (Komal Nishad)", "Flatted 2nd (Komal Rishabh)"],
+    "correctAnswer": "Raised sharp 4th (Tivra Madhyam)",
+    "explanation": "Raising the 4th scale degree by a semitone gives Kalyan Thaat / Lydian mode its bright, lifted character."
+  },
+  {
+    "id": "theo-3",
+    "category": "Music theory",
+    "question": "How many beats are in one cycle (Avartan) of Hindustani Teental?",
+    "options": ["16 beats", "10 beats", "12 beats", "7 beats"],
+    "correctAnswer": "16 beats",
+    "explanation": "Teental consists of 16 Matras organized into four equal groups (vibhags) of 4 beats each."
+  },
+  {
+    "id": "theo-4",
+    "category": "Music theory",
+    "question": "Which notes form a C Minor triad?",
+    "options": ["C – Eb – G", "C – E – G", "C – Eb – Gb", "C – F – G"],
+    "correctAnswer": "C – Eb – G",
+    "explanation": "A minor triad lowers the 3rd degree of a major triad by one semitone (1 – b3 – 5)."
+  },
+  {
+    "id": "theo-5",
+    "category": "Music theory",
+    "question": "In Indian classical music, what is the 'Sam'?",
+    "options": ["The first beat of the rhythmic Tala cycle", "The highest note in an octave", "A bamboo flute ornament", "The final tempo slowdown"],
+    "correctAnswer": "The first beat of the rhythmic Tala cycle",
+    "explanation": "'Sam' is beat 1 of a Tala cycle, where melodic phrases and rhythmic improvisations resolve together."
+  },
+  {
+    "id": "theo-6",
+    "category": "Music theory",
+    "question": "What does the top number in a 3/4 time signature tell a musician?",
+    "options": ["There are 3 beats per bar", "Play at 34 BPM", "Use only 3 chords", "The bar lasts 3 seconds"],
+    "correctAnswer": "There are 3 beats per bar",
+    "explanation": "The top number indicates beats per measure (3), while the bottom number (4) specifies that a quarter note gets one beat."
+  },
+  {
+    "id": "theo-7",
+    "category": "Music theory",
+    "question": "A pentatonic scale contains how many notes per octave?",
+    "options": ["5 notes", "7 notes", "8 notes", "12 notes"],
+    "correctAnswer": "5 notes",
+    "explanation": "'Penta' means five—for example, Raag Bhupali (Sa–Re–Ga–Pa–Dha) and the Western Major Pentatonic."
+  },
+  {
+    "id": "theo-8",
+    "category": "Music theory",
+    "question": "In Western music, what is the standard concert reference pitch for the note A4?",
+    "options": ["440 Hz", "528 Hz", "256 Hz", "392 Hz"],
+    "correctAnswer": "440 Hz",
+    "explanation": "ISO 16 defines A4 (the A above middle C) at 440 vibrations per second (440 Hz)."
+  },
+  {
+    "id": "hist-1",
+    "category": "Music history",
+    "question": "Which ancient Indian treatise by Bharata Muni systematically described 22 Shrutis and instrument classes?",
+    "options": ["Natya Shastra", "Arthashastra", "Panchatantra", "Brihadaranyaka"],
+    "correctAnswer": "Natya Shastra",
+    "explanation": "Composed around 200 BCE–200 CE, the Natya Shastra laid foundational frameworks for Indian music, drama, and acoustics."
+  },
+  {
+    "id": "hist-2",
+    "category": "Music history",
+    "question": "Tyagaraja, Muthuswami Dikshitar, and Syama Sastri are collectively known as what?",
+    "options": ["The Trinity of Carnatic Music", "The Agra Gharana Founders", "The Baroque Trio", "The Sufi Masters"],
+    "correctAnswer": "The Trinity of Carnatic Music",
+    "explanation": "Active in 18th–19th century Thanjavur, these three composers elevated the Kriti format in Carnatic music."
+  },
+  {
+    "id": "hist-3",
+    "category": "Music history",
+    "question": "Which musical era immediately followed the Baroque period (c. 1750)?",
+    "options": ["The Classical Era", "The Medieval Era", "The Impressionist Era", "The Jazz Age"],
+    "correctAnswer": "The Classical Era",
+    "explanation": "After J.S. Bach's death in 1750, European art music shifted toward the clear balanced forms of Mozart and Haydn."
+  },
+  {
+    "id": "hist-4",
+    "category": "Music history",
+    "question": "Who pioneered multitrack magnetic tape recording ('sound-on-sound') and solid-body electric guitar designs?",
+    "options": ["Les Paul", "Leo Fender", "Robert Moog", "Thomas Edison"],
+    "correctAnswer": "Les Paul",
+    "explanation": "Guitarist and inventor Les Paul helped create multitrack overdubbing in the late 1940s and 1950s."
+  },
+  {
+    "id": "hist-5",
+    "category": "Music history",
+    "question": "Why did 44.1 kHz become the standard sample rate for audio CDs?",
+    "options": ["To exceed double human hearing (~20 kHz) and fit early video-tape storage math", "Because vinyl records spin at 44.1 RPM", "It was the clock speed of the first iPod", "It matches 440 Hz multiplied by 10"],
+    "correctAnswer": "To exceed double human hearing (~20 kHz) and fit early video-tape storage math",
+    "explanation": "Per the Nyquist theorem, sampling above 40 kHz captures frequencies up to 20 kHz cleanly, and 44.1 kHz aligned with NTSC/PAL video recorders used for digital mastering."
+  },
+  {
+    "id": "hist-6",
+    "category": "Music history",
+    "question": "Which 13th-century treatise by Sarngadeva bridged ancient Indian music theory before Hindustani and Carnatic styles diverged?",
+    "options": ["Sangita Ratnakara", "Sangeet Parijat", "Geet Govinda", "Ragatarangini"],
+    "correctAnswer": "Sangita Ratnakara",
+    "explanation": "Written in the 13th century, Sangita Ratnakara is revered as an authoritative reference by both Northern and Southern traditions."
+  },
+  {
+    "id": "hist-7",
+    "category": "Music history",
+    "question": "Which early 20th-century American genre combined African rhythmic syncopation, blues tonality, and brass-band improvisation?",
+    "options": ["Jazz", "Grunge", "Synthwave", "Baroque Opera"],
+    "correctAnswer": "Jazz",
+    "explanation": "Jazz emerged in New Orleans in the early 1900s and reshaped popular harmony and rhythm worldwide."
+  },
+  {
+    "id": "hist-8",
+    "category": "Music history",
+    "question": "Which 1970s German electronic band helped pioneer synthesizer-driven pop and rhythmic sequencing?",
+    "options": ["Kraftwerk", "Pink Floyd", "The Doors", "Fleetwood Mac"],
+    "correctAnswer": "Kraftwerk",
+    "explanation": "Kraftwerk's albums such as Autobahn and Trans-Europe Express influenced synth-pop, techno, and early hip-hop."
+  },
+  {
+    "id": "punj-1",
+    "category": "Punjabi music",
+    "question": "Which traditional single-string plucked instrument gives classic Punjabi Bhangra its high, twangy melodic riff?",
+    "options": ["Tumbi", "Sarod", "Santoor", "Ghatam"],
+    "correctAnswer": "Tumbi",
+    "explanation": "Popularized on stage by Lal Chand Yamla Jatt and Kuldip Manak, the single-string Tumbi drives traditional Punjabi folk and Bhangra hooks."
+  },
+  {
+    "id": "punj-2",
+    "category": "Punjabi music",
+    "question": "Which Punjabi singer-actor released the 2020 chart-topping album G.O.A.T., featuring tracks like 'Born to Shine'?",
+    "options": ["Diljit Dosanjh", "Guru Randhawa", "B Praak", "Jass Manak"],
+    "correctAnswer": "Diljit Dosanjh",
+    "explanation": "Diljit Dosanjh's 2020 album G.O.A.T. blended Punjabi folk vocals with modern hip-hop and dance production."
+  },
+  {
+    "id": "punj-3",
+    "category": "Punjabi music",
+    "question": "Which Punjabi trio of AP Dhillon, Gurinder Gill, and Shinda Kahlon broke out globally with which 2020 single?",
+    "options": ["Brown Munde", "Lover", "Do You Know", "Tauba Tauba"],
+    "correctAnswer": "Brown Munde",
+    "explanation": "Released in September 2020 alongside producer Gminxr, 'Brown Munde' propelled the Punjabi-Canadian trap wave worldwide."
+  },
+  {
+    "id": "punj-4",
+    "category": "Punjabi music",
+    "question": "Which double-headed wooden barrel drum provides the foundational 8-beat Chaal rhythm in Bhangra?",
+    "options": ["Dhol", "Tabla", "Mridangam", "Cajon"],
+    "correctAnswer": "Dhol",
+    "explanation": "Played with two sticks (dagga and tilli), the Dhol produces the booming bass and crisp syncopated rhythms of Bhangra."
+  },
+  {
+    "id": "punj-5",
+    "category": "Punjabi music",
+    "question": "Which Punjabi Sufi artist is celebrated for poetic tracks like 'Sai' and 'Sajjan Raazi'?",
+    "options": ["Satinder Sartaaj", "Harrdy Sandhu", "Shubh", "Yo Yo Honey Singh"],
+    "correctAnswer": "Satinder Sartaaj",
+    "explanation": "Dr. Satinder Sartaaj holds a doctorate in Sufi music and blends classical Punjabi poetry with folk melodies."
+  },
+  {
+    "id": "punj-6",
+    "category": "Punjabi music",
+    "question": "Who produced the Punjabi-pop hit album Making Memories (2023) featuring 'Softly'?",
+    "options": ["Karan Aujla & Ikky", "Diljit Dosanjh & Intense", "AP Dhillon & Money Musik", "Sidhu Moose Wala & The Kidd"],
+    "correctAnswer": "Karan Aujla & Ikky",
+    "explanation": "Karan Aujla and producer Ikky crafted Making Memories (2023), fusing Punjabi lyricism with sleek R&B-pop grooves."
+  },
+  {
+    "id": "punj-7",
+    "category": "Punjabi music",
+    "question": "Which paired wooden flute instrument, where one pipe plays a drone and the other plays melody, is iconic in Punjabi folk?",
+    "options": ["Algoza", "Shehnai", "Bansuri", "Nadaswaram"],
+    "correctAnswer": "Algoza",
+    "explanation": "The Algoza consists of two joined beak flutes blown simultaneously, producing continuous drone harmony alongside folk melodies."
+  },
+  {
+    "id": "punj-8",
+    "category": "Punjabi music",
+    "question": "Which veteran Punjabi folk singer-songwriter is renowned for iconic hits like 'Chhalla' and 'Dil Da Mamla Hai'?",
+    "options": ["Gurdas Maan", "Harbhajan Mann", "Babbu Maan", "Amrinder Gill"],
+    "correctAnswer": "Gurdas Maan",
+    "explanation": "Gurdas Maan rose to prominence in 1980 with 'Dil Da Mamla Hai' and remains a foundational figure in Punjabi folk music."
+  }
+]
